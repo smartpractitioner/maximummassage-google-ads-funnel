@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-11-28T16:36:50.423Z",
+  "updatedAt": "2026-12-05T15:06:47.529Z",
   "dataThrough": "2026-11",
-  "lastDataDate": "2026-11-28",
+  "lastDataDate": "2026-11-30",
   "snapshotRanges": {
     "1mo": {
       "start": "2026-11-01",
-      "end": "2026-11-28"
+      "end": "2026-11-30"
     },
     "4mo": {
       "start": "2026-08-01",
-      "end": "2026-11-28"
+      "end": "2026-11-30"
     },
     "12mo": {
       "start": "2025-12-01",
-      "end": "2026-11-28"
+      "end": "2026-11-30"
     }
   },
   "practitioners": {
@@ -53,18 +53,18 @@
       "2026.04 revenue from may 1 2024 to apr 30 2025.xlsx",
       "2026.04 revenues last 12 months May 1 2025 to April 30 2026.csv",
       "2026.08 revenues May 1 2026 to Aug 31 2026.csv",
-      "2026.11 revenues Sep 1 2026 to Nov 28 2026.csv"
+      "2026.12 revenues Sep 1 2026 to Nov 30 2026.csv"
     ],
     "cancellations": [
       "2026.04 12 month may 1 2025 to april 30 2026 Cancelled appointments.csv",
       "2026.04 may 1 2024 to apr 30 2025 cancellations.xlsx",
       "2026.08 cancelled appointments May 1 2026 to Aug 31 2026.csv",
-      "2026.11 appointment status Sep 1 2026 to Nov 28 2026.csv"
+      "2026.12 appointment status Sep 1 2026 to Nov 30 2026.csv"
     ],
     "availability": {
-      "12mo": "Available vs Booked 12 months ending nov 28 2026.csv",
-      "4mo": "Available vs Booked 4 months ending nov 28 2026.csv",
-      "1mo": "2026.11 month snapshot Nov 1 to Nov 28 2026.csv"
+      "12mo": "Available vs Booked 12 months ending nov 30 2026.csv",
+      "4mo": "Available vs Booked 4 months ending nov 30 2026.csv",
+      "1mo": "2026.11 month snapshot Nov 1 to Nov 30 2026.csv"
     }
   },
   "segments": {
@@ -5932,7 +5932,7 @@
         },
         {
           "date": "2026-10-26",
-          "revenue": 2829.3,
+          "revenue": 2779.3,
           "completed": 19,
           "cancelled": 6,
           "booked": 25
@@ -6058,21 +6058,21 @@
         },
         {
           "date": "2026-11-15",
-          "revenue": 1136.79,
+          "revenue": 1283.79,
           "completed": 11,
           "cancelled": 0,
           "booked": 11
         },
         {
           "date": "2026-11-16",
-          "revenue": 1681.5,
+          "revenue": 1606.5,
           "completed": 13,
           "cancelled": 2,
           "booked": 15
         },
         {
           "date": "2026-11-17",
-          "revenue": 2220.42,
+          "revenue": 2183.67,
           "completed": 21,
           "cancelled": 6,
           "booked": 27
@@ -6142,45 +6142,59 @@
         },
         {
           "date": "2026-11-27",
+          "revenue": 248,
+          "completed": 2,
+          "cancelled": 4,
+          "booked": 6
+        },
+        {
+          "date": "2026-11-29",
+          "revenue": 2305.72,
+          "completed": 18,
+          "cancelled": 0,
+          "booked": 18
+        },
+        {
+          "date": "2026-11-30",
           "revenue": 0,
           "completed": 0,
-          "cancelled": 4,
-          "booked": 4
+          "cancelled": 5,
+          "booked": 5
         }
       ],
       "snapshot": {
         "1mo": {
-          "shiftHours": 512.9,
-          "apptHours": 386.7,
-          "completedHours": 286.9,
-          "cancelledHours": 99.8,
-          "idleHours": 126.3,
-          "apptCount": 326,
-          "cancelledCount": 88,
+          "shiftHours": 534.1,
+          "apptHours": 405.4,
+          "completedHours": 299.9,
+          "cancelledHours": 105.5,
+          "idleHours": 128.7,
+          "apptCount": 342,
+          "cancelledCount": 93,
           "windowStart": "2026-11-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         },
         "4mo": {
-          "shiftHours": 2178.9,
-          "apptHours": 1489.8,
-          "completedHours": 1033,
-          "cancelledHours": 456.7,
-          "idleHours": 689.1,
-          "apptCount": 1263,
-          "cancelledCount": 396,
+          "shiftHours": 2200.1,
+          "apptHours": 1507.3,
+          "completedHours": 1044.8,
+          "cancelledHours": 462.5,
+          "idleHours": 692.8,
+          "apptCount": 1278,
+          "cancelledCount": 401,
           "windowStart": "2026-08-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         },
         "12mo": {
-          "shiftHours": 6701.2,
-          "apptHours": 4440.7,
-          "completedHours": 3130,
-          "cancelledHours": 1310.7,
-          "idleHours": 2260.5,
-          "apptCount": 3859,
-          "cancelledCount": 1153,
+          "shiftHours": 6722.3,
+          "apptHours": 4458.2,
+          "completedHours": 3141.8,
+          "cancelledHours": 1316.4,
+          "idleHours": 2264.2,
+          "apptCount": 3874,
+          "cancelledCount": 1158,
           "windowStart": "2025-12-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         }
       }
     },
@@ -11880,7 +11894,7 @@
         },
         {
           "date": "2026-10-26",
-          "revenue": 2270.7,
+          "revenue": 2220.7,
           "completed": 15,
           "cancelled": 0,
           "booked": 15
@@ -12013,7 +12027,7 @@
         },
         {
           "date": "2026-11-16",
-          "revenue": 1534.5,
+          "revenue": 1459.5,
           "completed": 12,
           "cancelled": 1,
           "booked": 13
@@ -12090,45 +12104,52 @@
         },
         {
           "date": "2026-11-27",
-          "revenue": 0,
-          "completed": 0,
+          "revenue": 248,
+          "completed": 2,
           "cancelled": 1,
-          "booked": 1
+          "booked": 3
+        },
+        {
+          "date": "2026-11-29",
+          "revenue": 585.9,
+          "completed": 4,
+          "cancelled": 0,
+          "booked": 4
         }
       ],
       "snapshot": {
         "1mo": {
-          "shiftHours": 308.9,
-          "apptHours": 236.9,
-          "completedHours": 175.9,
+          "shiftHours": 316.8,
+          "apptHours": 243.7,
+          "completedHours": 182.7,
           "cancelledHours": 61,
-          "idleHours": 72,
-          "apptCount": 173,
+          "idleHours": 73.2,
+          "apptCount": 178,
           "cancelledCount": 44,
           "windowStart": "2026-11-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         },
         "4mo": {
-          "shiftHours": 1425.7,
-          "apptHours": 984,
-          "completedHours": 690.8,
+          "shiftHours": 1433.6,
+          "apptHours": 989.5,
+          "completedHours": 696.3,
           "cancelledHours": 293.3,
-          "idleHours": 441.7,
-          "apptCount": 721,
+          "idleHours": 444.1,
+          "apptCount": 725,
           "cancelledCount": 214,
           "windowStart": "2026-08-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         },
         "12mo": {
-          "shiftHours": 4368.7,
-          "apptHours": 2741.9,
-          "completedHours": 1949.3,
+          "shiftHours": 4376.6,
+          "apptHours": 2747.4,
+          "completedHours": 1954.8,
           "cancelledHours": 792.7,
-          "idleHours": 1626.8,
-          "apptCount": 2001,
+          "idleHours": 1629.2,
+          "apptCount": 2005,
           "cancelledCount": 586,
           "windowStart": "2025-12-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         }
       }
     },
@@ -16257,41 +16278,48 @@
           "completed": 3,
           "cancelled": 0,
           "booked": 3
+        },
+        {
+          "date": "2026-11-27",
+          "revenue": 248,
+          "completed": 2,
+          "cancelled": 0,
+          "booked": 2
         }
       ],
       "snapshot": {
         "1mo": {
-          "shiftHours": 139.7,
-          "apptHours": 70.5,
-          "completedHours": 48.3,
+          "shiftHours": 142.6,
+          "apptHours": 71.8,
+          "completedHours": 49.6,
           "cancelledHours": 22.2,
-          "idleHours": 69.2,
-          "apptCount": 51,
+          "idleHours": 70.8,
+          "apptCount": 52,
           "cancelledCount": 15,
           "windowStart": "2026-11-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         },
         "4mo": {
-          "shiftHours": 656.4,
+          "shiftHours": 659.3,
           "apptHours": 306.3,
           "completedHours": 223.3,
           "cancelledHours": 83.1,
-          "idleHours": 350.1,
+          "idleHours": 353,
           "apptCount": 222,
           "cancelledCount": 58,
           "windowStart": "2026-08-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         },
         "12mo": {
-          "shiftHours": 2196.6,
+          "shiftHours": 2199.5,
           "apptHours": 904.4,
           "completedHours": 674.6,
           "cancelledHours": 229.8,
-          "idleHours": 1292.2,
+          "idleHours": 1295.1,
           "apptCount": 645,
           "cancelledCount": 167,
           "windowStart": "2025-12-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         }
       }
     },
@@ -18450,37 +18478,37 @@
       ],
       "snapshot": {
         "1mo": {
-          "shiftHours": 50.5,
+          "shiftHours": 53.4,
           "apptHours": 22.3,
           "completedHours": 11.9,
           "cancelledHours": 10.3,
-          "idleHours": 28.3,
+          "idleHours": 31.2,
           "apptCount": 15,
           "cancelledCount": 7,
           "windowStart": "2026-11-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         },
         "4mo": {
-          "shiftHours": 229.6,
+          "shiftHours": 232.5,
           "apptHours": 101.9,
           "completedHours": 67.3,
           "cancelledHours": 34.6,
-          "idleHours": 127.7,
+          "idleHours": 130.6,
           "apptCount": 70,
           "cancelledCount": 23,
           "windowStart": "2026-08-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         },
         "12mo": {
-          "shiftHours": 859,
+          "shiftHours": 861.9,
           "apptHours": 351.8,
           "completedHours": 263.3,
           "cancelledHours": 88.5,
-          "idleHours": 507.3,
+          "idleHours": 510.2,
           "apptCount": 239,
           "cancelledCount": 62,
           "windowStart": "2025-12-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         }
       }
     },
@@ -19597,7 +19625,7 @@
           "apptCount": 10,
           "cancelledCount": 4,
           "windowStart": "2026-11-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         },
         "4mo": {
           "shiftHours": 212.5,
@@ -19608,7 +19636,7 @@
           "apptCount": 52,
           "cancelledCount": 17,
           "windowStart": "2026-08-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         },
         "12mo": {
           "shiftHours": 635,
@@ -19619,7 +19647,7 @@
           "apptCount": 118,
           "cancelledCount": 42,
           "windowStart": "2025-12-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         }
       }
     },
@@ -21835,7 +21863,7 @@
           "apptCount": 18,
           "cancelledCount": 4,
           "windowStart": "2026-11-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         },
         "4mo": {
           "shiftHours": 158.1,
@@ -21846,7 +21874,7 @@
           "apptCount": 71,
           "cancelledCount": 14,
           "windowStart": "2026-08-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         },
         "12mo": {
           "shiftHours": 526.3,
@@ -21857,7 +21885,7 @@
           "apptCount": 208,
           "cancelledCount": 37,
           "windowStart": "2025-12-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         }
       }
     },
@@ -22997,19 +23025,26 @@
           "completed": 1,
           "cancelled": 0,
           "booked": 1
+        },
+        {
+          "date": "2026-11-27",
+          "revenue": 248,
+          "completed": 2,
+          "cancelled": 0,
+          "booked": 2
         }
       ],
       "snapshot": {
         "1mo": {
           "shiftHours": 15,
-          "apptHours": 10,
-          "completedHours": 10,
+          "apptHours": 11.3,
+          "completedHours": 11.3,
           "cancelledHours": 0,
-          "idleHours": 5,
-          "apptCount": 8,
+          "idleHours": 3.8,
+          "apptCount": 9,
           "cancelledCount": 0,
           "windowStart": "2026-11-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         },
         "4mo": {
           "shiftHours": 56.3,
@@ -23020,7 +23055,7 @@
           "apptCount": 29,
           "cancelledCount": 4,
           "windowStart": "2026-08-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         },
         "12mo": {
           "shiftHours": 176.3,
@@ -23031,7 +23066,7 @@
           "apptCount": 80,
           "cancelledCount": 26,
           "windowStart": "2025-12-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         }
       }
     },
@@ -26736,7 +26771,7 @@
         },
         {
           "date": "2026-11-15",
-          "revenue": 294,
+          "revenue": 441,
           "completed": 3,
           "cancelled": 0,
           "booked": 3
@@ -26764,10 +26799,10 @@
         },
         {
           "date": "2026-11-19",
-          "revenue": 758.1,
-          "completed": 6,
+          "revenue": 735,
+          "completed": 5,
           "cancelled": 0,
-          "booked": 6
+          "booked": 5
         },
         {
           "date": "2026-11-20",
@@ -26817,41 +26852,55 @@
           "completed": 0,
           "cancelled": 1,
           "booked": 1
+        },
+        {
+          "date": "2026-11-29",
+          "revenue": 525,
+          "completed": 4,
+          "cancelled": 0,
+          "booked": 4
+        },
+        {
+          "date": "2026-11-30",
+          "revenue": 0,
+          "completed": 0,
+          "cancelled": 4,
+          "booked": 4
         }
       ],
       "snapshot": {
         "1mo": {
-          "shiftHours": 105,
-          "apptHours": 81.5,
+          "shiftHours": 110,
+          "apptHours": 86.5,
           "completedHours": 70.3,
-          "cancelledHours": 11.2,
+          "cancelledHours": 16.2,
           "idleHours": 23.5,
-          "apptCount": 64,
-          "cancelledCount": 9,
+          "apptCount": 68,
+          "cancelledCount": 13,
           "windowStart": "2026-11-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         },
         "4mo": {
-          "shiftHours": 415.3,
-          "apptHours": 265.3,
+          "shiftHours": 420.3,
+          "apptHours": 270.3,
           "completedHours": 202.3,
-          "cancelledHours": 63,
+          "cancelledHours": 68,
           "idleHours": 150,
-          "apptCount": 210,
-          "cancelledCount": 50,
+          "apptCount": 214,
+          "cancelledCount": 54,
           "windowStart": "2026-08-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         },
         "12mo": {
-          "shiftHours": 1189.3,
-          "apptHours": 761,
+          "shiftHours": 1194.3,
+          "apptHours": 766,
           "completedHours": 575.3,
-          "cancelledHours": 185.7,
+          "cancelledHours": 190.7,
           "idleHours": 428.3,
-          "apptCount": 601,
-          "cancelledCount": 145,
+          "apptCount": 605,
+          "cancelledCount": 149,
           "windowStart": "2025-12-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         }
       }
     },
@@ -31270,7 +31319,7 @@
         },
         {
           "date": "2026-11-17",
-          "revenue": 1321.42,
+          "revenue": 1284.67,
           "completed": 13,
           "cancelled": 0,
           "booked": 13
@@ -31284,10 +31333,10 @@
         },
         {
           "date": "2026-11-19",
-          "revenue": 1612.47,
-          "completed": 13,
+          "revenue": 1635.57,
+          "completed": 14,
           "cancelled": 0,
-          "booked": 13
+          "booked": 14
         },
         {
           "date": "2026-11-20",
@@ -31337,41 +31386,55 @@
           "completed": 0,
           "cancelled": 2,
           "booked": 2
+        },
+        {
+          "date": "2026-11-29",
+          "revenue": 1194.82,
+          "completed": 10,
+          "cancelled": 0,
+          "booked": 10
+        },
+        {
+          "date": "2026-11-30",
+          "revenue": 0,
+          "completed": 0,
+          "cancelled": 1,
+          "booked": 1
         }
       ],
       "snapshot": {
         "1mo": {
-          "shiftHours": 99,
-          "apptHours": 68.3,
-          "completedHours": 40.7,
-          "cancelledHours": 27.5,
-          "idleHours": 30.8,
-          "apptCount": 89,
-          "cancelledCount": 35,
+          "shiftHours": 107.3,
+          "apptHours": 75.3,
+          "completedHours": 47,
+          "cancelledHours": 28.3,
+          "idleHours": 32,
+          "apptCount": 96,
+          "cancelledCount": 36,
           "windowStart": "2026-11-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         },
         "4mo": {
-          "shiftHours": 338,
-          "apptHours": 240.5,
-          "completedHours": 140,
-          "cancelledHours": 100.5,
-          "idleHours": 97.5,
-          "apptCount": 332,
-          "cancelledCount": 132,
+          "shiftHours": 346.3,
+          "apptHours": 247.5,
+          "completedHours": 146.3,
+          "cancelledHours": 101.2,
+          "idleHours": 98.8,
+          "apptCount": 339,
+          "cancelledCount": 133,
           "windowStart": "2026-08-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         },
         "12mo": {
-          "shiftHours": 1143.3,
-          "apptHours": 937.8,
-          "completedHours": 605.5,
-          "cancelledHours": 332.2,
-          "idleHours": 205.5,
-          "apptCount": 1257,
-          "cancelledCount": 422,
+          "shiftHours": 1151.5,
+          "apptHours": 944.8,
+          "completedHours": 611.8,
+          "cancelledHours": 333,
+          "idleHours": 206.8,
+          "apptCount": 1264,
+          "cancelledCount": 423,
           "windowStart": "2025-12-01",
-          "windowEnd": "2026-11-28"
+          "windowEnd": "2026-11-30"
         }
       }
     }
@@ -31379,37 +31442,37 @@
   "practitionerUtilization": {
     "Brookelyn Brolly": {
       "1mo": {
-        "shiftHours": 50.5,
+        "shiftHours": 53.4,
         "apptHours": 22.3,
         "completedHours": 11.9,
         "cancelledHours": 10.3,
-        "idleHours": 28.3,
+        "idleHours": 31.2,
         "apptCount": 15,
         "cancelledCount": 7,
         "windowStart": "2026-11-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       },
       "4mo": {
-        "shiftHours": 229.6,
+        "shiftHours": 232.5,
         "apptHours": 101.9,
         "completedHours": 67.3,
         "cancelledHours": 34.6,
-        "idleHours": 127.7,
+        "idleHours": 130.6,
         "apptCount": 70,
         "cancelledCount": 23,
         "windowStart": "2026-08-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       },
       "12mo": {
-        "shiftHours": 859,
+        "shiftHours": 861.9,
         "apptHours": 351.8,
         "completedHours": 263.3,
         "cancelledHours": 88.5,
-        "idleHours": 507.3,
+        "idleHours": 510.2,
         "apptCount": 239,
         "cancelledCount": 62,
         "windowStart": "2025-12-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       }
     },
     "Charlotte Tooth": {
@@ -31422,7 +31485,7 @@
         "apptCount": 10,
         "cancelledCount": 4,
         "windowStart": "2026-11-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       },
       "4mo": {
         "shiftHours": 212.5,
@@ -31433,7 +31496,7 @@
         "apptCount": 52,
         "cancelledCount": 17,
         "windowStart": "2026-08-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       },
       "12mo": {
         "shiftHours": 635,
@@ -31444,7 +31507,7 @@
         "apptCount": 118,
         "cancelledCount": 42,
         "windowStart": "2025-12-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       }
     },
     "Kassandra Wilson": {
@@ -31457,7 +31520,7 @@
         "apptCount": 35,
         "cancelledCount": 10,
         "windowStart": "2026-11-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       },
       "4mo": {
         "shiftHours": 175.8,
@@ -31468,7 +31531,7 @@
         "apptCount": 151,
         "cancelledCount": 74,
         "windowStart": "2026-08-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       },
       "12mo": {
         "shiftHours": 561.3,
@@ -31479,7 +31542,7 @@
         "apptCount": 460,
         "cancelledCount": 203,
         "windowStart": "2025-12-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       }
     },
     "Laura Craig-Conn": {
@@ -31493,7 +31556,7 @@
         "apptCount": 30,
         "cancelledCount": 16,
         "windowStart": "2026-08-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       },
       "12mo": {
         "shiftHours": 360.4,
@@ -31504,7 +31567,7 @@
         "apptCount": 101,
         "cancelledCount": 25,
         "windowStart": "2025-12-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       }
     },
     "Lindsey Stauffer": {
@@ -31517,7 +31580,7 @@
         "apptCount": 18,
         "cancelledCount": 4,
         "windowStart": "2026-11-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       },
       "4mo": {
         "shiftHours": 158.1,
@@ -31528,7 +31591,7 @@
         "apptCount": 71,
         "cancelledCount": 14,
         "windowStart": "2026-08-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       },
       "12mo": {
         "shiftHours": 526.3,
@@ -31539,20 +31602,20 @@
         "apptCount": 208,
         "cancelledCount": 37,
         "windowStart": "2025-12-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       }
     },
     "Meagan Brown": {
       "1mo": {
         "shiftHours": 15,
-        "apptHours": 10,
-        "completedHours": 10,
+        "apptHours": 11.3,
+        "completedHours": 11.3,
         "cancelledHours": 0,
-        "idleHours": 5,
-        "apptCount": 8,
+        "idleHours": 3.8,
+        "apptCount": 9,
         "cancelledCount": 0,
         "windowStart": "2026-11-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       },
       "4mo": {
         "shiftHours": 56.3,
@@ -31563,7 +31626,7 @@
         "apptCount": 29,
         "cancelledCount": 4,
         "windowStart": "2026-08-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       },
       "12mo": {
         "shiftHours": 176.3,
@@ -31574,77 +31637,77 @@
         "apptCount": 80,
         "cancelledCount": 26,
         "windowStart": "2025-12-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       }
     },
     "Melissa Wecker": {
       "1mo": {
-        "shiftHours": 99,
-        "apptHours": 68.3,
-        "completedHours": 40.7,
-        "cancelledHours": 27.5,
-        "idleHours": 30.8,
-        "apptCount": 89,
-        "cancelledCount": 35,
+        "shiftHours": 107.3,
+        "apptHours": 75.3,
+        "completedHours": 47,
+        "cancelledHours": 28.3,
+        "idleHours": 32,
+        "apptCount": 96,
+        "cancelledCount": 36,
         "windowStart": "2026-11-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       },
       "4mo": {
-        "shiftHours": 338,
-        "apptHours": 240.5,
-        "completedHours": 140,
-        "cancelledHours": 100.5,
-        "idleHours": 97.5,
-        "apptCount": 332,
-        "cancelledCount": 132,
+        "shiftHours": 346.3,
+        "apptHours": 247.5,
+        "completedHours": 146.3,
+        "cancelledHours": 101.2,
+        "idleHours": 98.8,
+        "apptCount": 339,
+        "cancelledCount": 133,
         "windowStart": "2026-08-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       },
       "12mo": {
-        "shiftHours": 1143.3,
-        "apptHours": 937.8,
-        "completedHours": 605.5,
-        "cancelledHours": 332.2,
-        "idleHours": 205.5,
-        "apptCount": 1257,
-        "cancelledCount": 422,
+        "shiftHours": 1151.5,
+        "apptHours": 944.8,
+        "completedHours": 611.8,
+        "cancelledHours": 333,
+        "idleHours": 206.8,
+        "apptCount": 1264,
+        "cancelledCount": 423,
         "windowStart": "2025-12-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       }
     },
     "Mike Viani": {
       "1mo": {
-        "shiftHours": 105,
-        "apptHours": 81.5,
+        "shiftHours": 110,
+        "apptHours": 86.5,
         "completedHours": 70.3,
-        "cancelledHours": 11.2,
+        "cancelledHours": 16.2,
         "idleHours": 23.5,
-        "apptCount": 64,
-        "cancelledCount": 9,
+        "apptCount": 68,
+        "cancelledCount": 13,
         "windowStart": "2026-11-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       },
       "4mo": {
-        "shiftHours": 415.3,
-        "apptHours": 265.3,
+        "shiftHours": 420.3,
+        "apptHours": 270.3,
         "completedHours": 202.3,
-        "cancelledHours": 63,
+        "cancelledHours": 68,
         "idleHours": 150,
-        "apptCount": 210,
-        "cancelledCount": 50,
+        "apptCount": 214,
+        "cancelledCount": 54,
         "windowStart": "2026-08-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       },
       "12mo": {
-        "shiftHours": 1189.3,
-        "apptHours": 761,
+        "shiftHours": 1194.3,
+        "apptHours": 766,
         "completedHours": 575.3,
-        "cancelledHours": 185.7,
+        "cancelledHours": 190.7,
         "idleHours": 428.3,
-        "apptCount": 601,
-        "cancelledCount": 145,
+        "apptCount": 605,
+        "cancelledCount": 149,
         "windowStart": "2025-12-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       }
     },
     "Tifila Henderson": {
@@ -31657,7 +31720,7 @@
         "apptCount": 12,
         "cancelledCount": 5,
         "windowStart": "2026-11-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       },
       "4mo": {
         "shiftHours": 66.3,
@@ -31668,7 +31731,7 @@
         "apptCount": 46,
         "cancelledCount": 9,
         "windowStart": "2026-08-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       },
       "12mo": {
         "shiftHours": 127,
@@ -31679,42 +31742,42 @@
         "apptCount": 69,
         "cancelledCount": 11,
         "windowStart": "2025-12-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       }
     },
     "Tracy Schneider-Steeves": {
       "1mo": {
-        "shiftHours": 94.3,
-        "apptHours": 95.5,
-        "completedHours": 78.5,
+        "shiftHours": 99.3,
+        "apptHours": 101,
+        "completedHours": 84,
         "cancelledHours": 17,
         "idleHours": 0,
-        "apptCount": 70,
+        "apptCount": 74,
         "cancelledCount": 13,
         "windowStart": "2026-11-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       },
       "4mo": {
-        "shiftHours": 382.3,
-        "apptHours": 356,
-        "completedHours": 279.7,
+        "shiftHours": 387.3,
+        "apptHours": 361.5,
+        "completedHours": 285.2,
         "cancelledHours": 76.3,
-        "idleHours": 26.3,
-        "apptCount": 260,
+        "idleHours": 25.8,
+        "apptCount": 264,
         "cancelledCount": 56,
         "windowStart": "2026-08-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       },
       "12mo": {
-        "shiftHours": 1039.4,
-        "apptHours": 940,
-        "completedHours": 710.5,
+        "shiftHours": 1044.4,
+        "apptHours": 945.5,
+        "completedHours": 716,
         "cancelledHours": 229.5,
-        "idleHours": 99.4,
-        "apptCount": 685,
+        "idleHours": 98.9,
+        "apptCount": 689,
         "cancelledCount": 169,
         "windowStart": "2025-12-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       }
     },
     "Willow Blacker-STUDENT THERAPIST": {
@@ -31727,7 +31790,7 @@
         "apptCount": 5,
         "cancelledCount": 1,
         "windowStart": "2026-11-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       },
       "4mo": {
         "shiftHours": 28,
@@ -31738,7 +31801,7 @@
         "apptCount": 12,
         "cancelledCount": 1,
         "windowStart": "2026-08-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       },
       "12mo": {
         "shiftHours": 84,
@@ -31749,7 +31812,7 @@
         "apptCount": 41,
         "cancelledCount": 11,
         "windowStart": "2025-12-01",
-        "windowEnd": "2026-11-28"
+        "windowEnd": "2026-11-30"
       }
     }
   },
@@ -43272,6 +43335,13 @@
         "completed": 1,
         "cancelled": 0,
         "booked": 1
+      },
+      {
+        "date": "2026-11-27",
+        "revenue": 248,
+        "completed": 2,
+        "cancelled": 0,
+        "booked": 2
       }
     ],
     "Melissa Wecker": [
@@ -47687,7 +47757,7 @@
       },
       {
         "date": "2026-11-17",
-        "revenue": 1321.42,
+        "revenue": 1284.67,
         "completed": 13,
         "cancelled": 0,
         "booked": 13
@@ -47701,10 +47771,10 @@
       },
       {
         "date": "2026-11-19",
-        "revenue": 1612.47,
-        "completed": 13,
+        "revenue": 1635.57,
+        "completed": 14,
         "cancelled": 0,
-        "booked": 13
+        "booked": 14
       },
       {
         "date": "2026-11-20",
@@ -47754,6 +47824,20 @@
         "completed": 0,
         "cancelled": 2,
         "booked": 2
+      },
+      {
+        "date": "2026-11-29",
+        "revenue": 1194.82,
+        "completed": 10,
+        "cancelled": 0,
+        "booked": 10
+      },
+      {
+        "date": "2026-11-30",
+        "revenue": 0,
+        "completed": 0,
+        "cancelled": 1,
+        "booked": 1
       }
     ],
     "Mike Viani": [
@@ -51455,7 +51539,7 @@
       },
       {
         "date": "2026-11-15",
-        "revenue": 294,
+        "revenue": 441,
         "completed": 3,
         "cancelled": 0,
         "booked": 3
@@ -51483,10 +51567,10 @@
       },
       {
         "date": "2026-11-19",
-        "revenue": 758.1,
-        "completed": 6,
+        "revenue": 735,
+        "completed": 5,
         "cancelled": 0,
-        "booked": 6
+        "booked": 5
       },
       {
         "date": "2026-11-20",
@@ -51536,6 +51620,20 @@
         "completed": 0,
         "cancelled": 1,
         "booked": 1
+      },
+      {
+        "date": "2026-11-29",
+        "revenue": 525,
+        "completed": 4,
+        "cancelled": 0,
+        "booked": 4
+      },
+      {
+        "date": "2026-11-30",
+        "revenue": 0,
+        "completed": 0,
+        "cancelled": 4,
+        "booked": 4
       }
     ],
     "Tifila Henderson": [
@@ -56265,6 +56363,13 @@
         "completed": 0,
         "cancelled": 1,
         "booked": 1
+      },
+      {
+        "date": "2026-11-29",
+        "revenue": 585.9,
+        "completed": 4,
+        "cancelled": 0,
+        "booked": 4
       }
     ],
     "Willow Blacker-STUDENT THERAPIST": [
@@ -56417,7 +56522,7 @@
       },
       {
         "date": "2026-10-26",
-        "revenue": 135,
+        "revenue": 85,
         "completed": 3,
         "cancelled": 0,
         "booked": 3
@@ -56431,7 +56536,7 @@
       },
       {
         "date": "2026-11-16",
-        "revenue": 75,
+        "revenue": 0,
         "completed": 1,
         "cancelled": 0,
         "booked": 1
