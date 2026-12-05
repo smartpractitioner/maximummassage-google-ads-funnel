@@ -1,0 +1,1285 @@
+{
+  "updatedAt": "2026-12-05T15:29:25.588Z",
+  "dataThrough": "2026-11",
+  "lastDataDate": "2026-11-30",
+  "firstMonth": "2024-05",
+  "months": [
+    {
+      "month": "2024-05",
+      "cancelled": 77,
+      "completed": 396,
+      "rate": 16.3,
+      "newClient": 4,
+      "onlineBooked": 36,
+      "notice": {
+        "under24h": 12,
+        "d1to3": 27,
+        "d3to7": 15,
+        "over7d": 23,
+        "unknown": 0
+      },
+      "reasons": {
+        "reschedule": 58,
+        "none": 5,
+        "noLonger": 11,
+        "practitioner": 3
+      },
+      "medianNoticeHours": 71.79504
+    },
+    {
+      "month": "2024-06",
+      "cancelled": 108,
+      "completed": 307,
+      "rate": 26,
+      "newClient": 3,
+      "onlineBooked": 57,
+      "notice": {
+        "under24h": 51,
+        "d1to3": 18,
+        "d3to7": 12,
+        "over7d": 27,
+        "unknown": 0
+      },
+      "reasons": {
+        "none": 9,
+        "reschedule": 45,
+        "practitioner": 49,
+        "noLonger": 5
+      },
+      "medianNoticeHours": 27.75528
+    },
+    {
+      "month": "2024-07",
+      "cancelled": 78,
+      "completed": 365,
+      "rate": 17.6,
+      "newClient": 6,
+      "onlineBooked": 41,
+      "notice": {
+        "under24h": 12,
+        "d1to3": 13,
+        "d3to7": 23,
+        "over7d": 30,
+        "unknown": 0
+      },
+      "reasons": {
+        "none": 13,
+        "reschedule": 55,
+        "noLonger": 8,
+        "practitioner": 2
+      },
+      "medianNoticeHours": 122.94528
+    },
+    {
+      "month": "2024-08",
+      "cancelled": 68,
+      "completed": 338,
+      "rate": 16.7,
+      "newClient": 3,
+      "onlineBooked": 39,
+      "notice": {
+        "under24h": 7,
+        "d1to3": 16,
+        "d3to7": 14,
+        "over7d": 31,
+        "unknown": 0
+      },
+      "reasons": {
+        "reschedule": 48,
+        "none": 12,
+        "noLonger": 4,
+        "practitioner": 4
+      },
+      "medianNoticeHours": 148.4724
+    },
+    {
+      "month": "2024-09",
+      "cancelled": 68,
+      "completed": 426,
+      "rate": 13.8,
+      "newClient": 8,
+      "onlineBooked": 38,
+      "notice": {
+        "under24h": 6,
+        "d1to3": 19,
+        "d3to7": 10,
+        "over7d": 33,
+        "unknown": 0
+      },
+      "reasons": {
+        "reschedule": 47,
+        "noLonger": 10,
+        "none": 8,
+        "practitioner": 3
+      },
+      "medianNoticeHours": 166.73544
+    },
+    {
+      "month": "2024-10",
+      "cancelled": 79,
+      "completed": 445,
+      "rate": 15.1,
+      "newClient": 5,
+      "onlineBooked": 52,
+      "notice": {
+        "under24h": 16,
+        "d1to3": 19,
+        "d3to7": 12,
+        "over7d": 32,
+        "unknown": 0
+      },
+      "reasons": {
+        "reschedule": 56,
+        "noLonger": 7,
+        "practitioner": 6,
+        "none": 10
+      },
+      "medianNoticeHours": 112.12536
+    },
+    {
+      "month": "2024-11",
+      "cancelled": 113,
+      "completed": 406,
+      "rate": 21.8,
+      "newClient": 5,
+      "onlineBooked": 80,
+      "notice": {
+        "under24h": 20,
+        "d1to3": 25,
+        "d3to7": 27,
+        "over7d": 41,
+        "unknown": 0
+      },
+      "reasons": {
+        "noLonger": 12,
+        "reschedule": 62,
+        "none": 29,
+        "practitioner": 10
+      },
+      "medianNoticeHours": 102.81072
+    },
+    {
+      "month": "2024-12",
+      "cancelled": 125,
+      "completed": 416,
+      "rate": 23.1,
+      "newClient": 7,
+      "onlineBooked": 82,
+      "notice": {
+        "under24h": 21,
+        "d1to3": 26,
+        "d3to7": 23,
+        "over7d": 55,
+        "unknown": 0
+      },
+      "reasons": {
+        "reschedule": 63,
+        "test": 1,
+        "noLonger": 15,
+        "practitioner": 7,
+        "other": 1,
+        "none": 37,
+        "illness": 1
+      },
+      "medianNoticeHours": 140.41632
+    },
+    {
+      "month": "2025-01",
+      "cancelled": 104,
+      "completed": 384,
+      "rate": 21.3,
+      "newClient": 12,
+      "onlineBooked": 81,
+      "notice": {
+        "under24h": 13,
+        "d1to3": 23,
+        "d3to7": 17,
+        "over7d": 51,
+        "unknown": 0
+      },
+      "reasons": {
+        "practitioner": 2,
+        "reschedule": 61,
+        "none": 34,
+        "noLonger": 7
+      },
+      "medianNoticeHours": 163.1712
+    },
+    {
+      "month": "2025-02",
+      "cancelled": 101,
+      "completed": 380,
+      "rate": 21,
+      "newClient": 8,
+      "onlineBooked": 77,
+      "notice": {
+        "under24h": 8,
+        "d1to3": 22,
+        "d3to7": 19,
+        "over7d": 52,
+        "unknown": 0
+      },
+      "reasons": {
+        "noLonger": 10,
+        "reschedule": 57,
+        "none": 32,
+        "practitioner": 2
+      },
+      "medianNoticeHours": 186.67632
+    },
+    {
+      "month": "2025-03",
+      "cancelled": 57,
+      "completed": 370,
+      "rate": 13.3,
+      "newClient": 2,
+      "onlineBooked": 33,
+      "notice": {
+        "under24h": 7,
+        "d1to3": 19,
+        "d3to7": 3,
+        "over7d": 28,
+        "unknown": 0
+      },
+      "reasons": {
+        "reschedule": 36,
+        "noLonger": 6,
+        "none": 14,
+        "practitioner": 1
+      },
+      "medianNoticeHours": 164.41512
+    },
+    {
+      "month": "2025-04",
+      "cancelled": 88,
+      "completed": 382,
+      "rate": 18.7,
+      "newClient": 4,
+      "onlineBooked": 50,
+      "notice": {
+        "under24h": 13,
+        "d1to3": 23,
+        "d3to7": 12,
+        "over7d": 40,
+        "unknown": 0
+      },
+      "reasons": {
+        "none": 7,
+        "reschedule": 56,
+        "noLonger": 8,
+        "practitioner": 17
+      },
+      "medianNoticeHours": 120.27072
+    },
+    {
+      "month": "2025-05",
+      "cancelled": 65,
+      "completed": 297,
+      "rate": 18,
+      "newClient": 1,
+      "onlineBooked": 43,
+      "notice": {
+        "under24h": 5,
+        "d1to3": 21,
+        "d3to7": 7,
+        "over7d": 32,
+        "unknown": 0
+      },
+      "reasons": {
+        "none": 9,
+        "reschedule": 39,
+        "noLonger": 15,
+        "practitioner": 2
+      },
+      "medianNoticeHours": 146.89272
+    },
+    {
+      "month": "2025-06",
+      "cancelled": 80,
+      "completed": 444,
+      "rate": 15.3,
+      "newClient": 2,
+      "onlineBooked": 52,
+      "notice": {
+        "under24h": 3,
+        "d1to3": 24,
+        "d3to7": 18,
+        "over7d": 35,
+        "unknown": 0
+      },
+      "reasons": {
+        "reschedule": 60,
+        "none": 8,
+        "practitioner": 4,
+        "noLonger": 8
+      },
+      "medianNoticeHours": 147.252
+    },
+    {
+      "month": "2025-07",
+      "cancelled": 104,
+      "completed": 351,
+      "rate": 22.9,
+      "newClient": 5,
+      "onlineBooked": 67,
+      "notice": {
+        "under24h": 16,
+        "d1to3": 37,
+        "d3to7": 16,
+        "over7d": 35,
+        "unknown": 0
+      },
+      "reasons": {
+        "reschedule": 66,
+        "noLonger": 14,
+        "none": 14,
+        "practitioner": 9,
+        "illness": 1
+      },
+      "medianNoticeHours": 70.47816
+    },
+    {
+      "month": "2025-08",
+      "cancelled": 52,
+      "completed": 337,
+      "rate": 13.4,
+      "newClient": 2,
+      "onlineBooked": 35,
+      "notice": {
+        "under24h": 5,
+        "d1to3": 21,
+        "d3to7": 9,
+        "over7d": 17,
+        "unknown": 0
+      },
+      "reasons": {
+        "none": 8,
+        "noLonger": 2,
+        "reschedule": 42
+      },
+      "medianNoticeHours": 94.41432
+    },
+    {
+      "month": "2025-09",
+      "cancelled": 85,
+      "completed": 388,
+      "rate": 18,
+      "newClient": 2,
+      "onlineBooked": 62,
+      "notice": {
+        "under24h": 14,
+        "d1to3": 22,
+        "d3to7": 16,
+        "over7d": 33,
+        "unknown": 0
+      },
+      "reasons": {
+        "reschedule": 57,
+        "none": 12,
+        "noLonger": 6,
+        "practitioner": 10
+      },
+      "medianNoticeHours": 96.80448
+    },
+    {
+      "month": "2025-10",
+      "cancelled": 82,
+      "completed": 348,
+      "rate": 19.1,
+      "newClient": 3,
+      "onlineBooked": 53,
+      "notice": {
+        "under24h": 23,
+        "d1to3": 19,
+        "d3to7": 10,
+        "over7d": 30,
+        "unknown": 0
+      },
+      "reasons": {
+        "reschedule": 53,
+        "none": 13,
+        "noLonger": 3,
+        "practitioner": 13
+      },
+      "medianNoticeHours": 71.28648
+    },
+    {
+      "month": "2025-11",
+      "cancelled": 84,
+      "completed": 338,
+      "rate": 19.9,
+      "newClient": 3,
+      "onlineBooked": 59,
+      "notice": {
+        "under24h": 9,
+        "d1to3": 26,
+        "d3to7": 15,
+        "over7d": 34,
+        "unknown": 0
+      },
+      "reasons": {
+        "reschedule": 56,
+        "none": 8,
+        "noLonger": 11,
+        "practitioner": 8,
+        "unsatisfied": 1
+      },
+      "medianNoticeHours": 114.77256
+    },
+    {
+      "month": "2025-12",
+      "cancelled": 100,
+      "completed": 336,
+      "rate": 22.9,
+      "newClient": 7,
+      "onlineBooked": 68,
+      "notice": {
+        "under24h": 11,
+        "d1to3": 34,
+        "d3to7": 17,
+        "over7d": 38,
+        "unknown": 0
+      },
+      "reasons": {
+        "reschedule": 69,
+        "practitioner": 5,
+        "noLonger": 13,
+        "none": 13
+      },
+      "medianNoticeHours": 97.40952
+    },
+    {
+      "month": "2026-01",
+      "cancelled": 70,
+      "completed": 342,
+      "rate": 17,
+      "newClient": 2,
+      "onlineBooked": 50,
+      "notice": {
+        "under24h": 8,
+        "d1to3": 16,
+        "d3to7": 15,
+        "over7d": 31,
+        "unknown": 0
+      },
+      "reasons": {
+        "other": 1,
+        "reschedule": 44,
+        "none": 11,
+        "practitioner": 6,
+        "noLonger": 8
+      },
+      "medianNoticeHours": 156.41664
+    },
+    {
+      "month": "2026-02",
+      "cancelled": 94,
+      "completed": 328,
+      "rate": 22.3,
+      "newClient": 2,
+      "onlineBooked": 67,
+      "notice": {
+        "under24h": 12,
+        "d1to3": 22,
+        "d3to7": 20,
+        "over7d": 40,
+        "unknown": 0
+      },
+      "reasons": {
+        "reschedule": 65,
+        "none": 15,
+        "noLonger": 9,
+        "practitioner": 5
+      },
+      "medianNoticeHours": 136.68192
+    },
+    {
+      "month": "2026-03",
+      "cancelled": 108,
+      "completed": 374,
+      "rate": 22.4,
+      "newClient": 8,
+      "onlineBooked": 79,
+      "notice": {
+        "under24h": 19,
+        "d1to3": 17,
+        "d3to7": 17,
+        "over7d": 55,
+        "unknown": 0
+      },
+      "reasons": {
+        "reschedule": 57,
+        "none": 15,
+        "practitioner": 13,
+        "noLonger": 22,
+        "other": 1
+      },
+      "medianNoticeHours": 235.20816
+    },
+    {
+      "month": "2026-04",
+      "cancelled": 125,
+      "completed": 367,
+      "rate": 25.4,
+      "newClient": 10,
+      "onlineBooked": 85,
+      "notice": {
+        "under24h": 30,
+        "d1to3": 21,
+        "d3to7": 32,
+        "over7d": 42,
+        "unknown": 0
+      },
+      "reasons": {
+        "reschedule": 69,
+        "none": 22,
+        "noLonger": 13,
+        "practitioner": 21
+      },
+      "medianNoticeHours": 94.75656
+    },
+    {
+      "month": "2026-05",
+      "cancelled": 88,
+      "completed": 360,
+      "rate": 19.6,
+      "newClient": 2,
+      "onlineBooked": 61,
+      "notice": {
+        "under24h": 15,
+        "d1to3": 20,
+        "d3to7": 17,
+        "over7d": 36,
+        "unknown": 0
+      },
+      "reasons": {
+        "noLonger": 11,
+        "reschedule": 58,
+        "none": 12,
+        "practitioner": 6,
+        "unsatisfied": 1
+      },
+      "medianNoticeHours": 110.18544
+    },
+    {
+      "month": "2026-06",
+      "cancelled": 114,
+      "completed": 397,
+      "rate": 22.3,
+      "newClient": 7,
+      "onlineBooked": 83,
+      "notice": {
+        "under24h": 14,
+        "d1to3": 41,
+        "d3to7": 18,
+        "over7d": 41,
+        "unknown": 0
+      },
+      "reasons": {
+        "none": 18,
+        "reschedule": 82,
+        "noLonger": 9,
+        "practitioner": 4,
+        "test": 1
+      },
+      "medianNoticeHours": 81.87336
+    },
+    {
+      "month": "2026-07",
+      "cancelled": 58,
+      "completed": 304,
+      "rate": 16,
+      "newClient": 2,
+      "onlineBooked": 35,
+      "notice": {
+        "under24h": 10,
+        "d1to3": 17,
+        "d3to7": 15,
+        "over7d": 16,
+        "unknown": 0
+      },
+      "reasons": {
+        "reschedule": 40,
+        "noLonger": 7,
+        "none": 7,
+        "test": 1,
+        "practitioner": 3
+      },
+      "medianNoticeHours": 81.3888
+    },
+    {
+      "month": "2026-08",
+      "cancelled": 89,
+      "completed": 372,
+      "rate": 19.3,
+      "newClient": 3,
+      "onlineBooked": 50,
+      "notice": {
+        "under24h": 16,
+        "d1to3": 21,
+        "d3to7": 21,
+        "over7d": 31,
+        "unknown": 0
+      },
+      "reasons": {
+        "reschedule": 55,
+        "other": 1,
+        "none": 15,
+        "practitioner": 9,
+        "noLonger": 9
+      },
+      "medianNoticeHours": 99.52824
+    },
+    {
+      "month": "2026-09",
+      "cancelled": 106,
+      "completed": 302,
+      "rate": 26,
+      "newClient": 13,
+      "onlineBooked": 68,
+      "notice": {
+        "under24h": 25,
+        "d1to3": 25,
+        "d3to7": 18,
+        "over7d": 38,
+        "unknown": 0
+      },
+      "reasons": {
+        "none": 16,
+        "reschedule": 66,
+        "noLonger": 12,
+        "practitioner": 11,
+        "other": 1
+      },
+      "medianNoticeHours": 76.77792
+    },
+    {
+      "month": "2026-10",
+      "cancelled": 113,
+      "completed": 367,
+      "rate": 23.5,
+      "newClient": 4,
+      "onlineBooked": 79,
+      "notice": {
+        "under24h": 20,
+        "d1to3": 28,
+        "d3to7": 24,
+        "over7d": 41,
+        "unknown": 0
+      },
+      "reasons": {
+        "reschedule": 62,
+        "none": 20,
+        "practitioner": 20,
+        "noLonger": 11
+      },
+      "medianNoticeHours": 119.652
+    },
+    {
+      "month": "2026-11",
+      "cancelled": 93,
+      "completed": 379,
+      "rate": 19.7,
+      "newClient": 3,
+      "onlineBooked": 71,
+      "notice": {
+        "under24h": 10,
+        "d1to3": 25,
+        "d3to7": 19,
+        "over7d": 39,
+        "unknown": 0
+      },
+      "reasons": {
+        "noLonger": 12,
+        "reschedule": 61,
+        "none": 15,
+        "practitioner": 5
+      },
+      "medianNoticeHours": 131.92776
+    }
+  ],
+  "periods": {
+    "last12": {
+      "start": "2025-12",
+      "end": "2026-11",
+      "months": 12,
+      "cancelled": 1158,
+      "completed": 4228,
+      "rate": 21.5,
+      "newClient": 63,
+      "notice": {
+        "under24h": 190,
+        "d1to3": 287,
+        "d3to7": 233,
+        "over7d": 448,
+        "unknown": 0
+      },
+      "reasons": {
+        "reschedule": 728,
+        "practitioner": 108,
+        "noLonger": 136,
+        "none": 179,
+        "other": 4,
+        "unsatisfied": 1,
+        "test": 2
+      },
+      "medianDaysBookedAhead": 23.8
+    },
+    "prior12": {
+      "start": "2024-12",
+      "end": "2025-11",
+      "months": 12,
+      "cancelled": 1027,
+      "completed": 4435,
+      "rate": 18.8,
+      "newClient": 51,
+      "notice": {
+        "under24h": 137,
+        "d1to3": 283,
+        "d3to7": 165,
+        "over7d": 442,
+        "unknown": 0
+      },
+      "reasons": {
+        "none": 196,
+        "reschedule": 646,
+        "noLonger": 105,
+        "practitioner": 75,
+        "illness": 2,
+        "unsatisfied": 1,
+        "test": 1,
+        "other": 1
+      },
+      "medianDaysBookedAhead": 27.9
+    }
+  },
+  "staff": [
+    {
+      "name": "Melissa Wecker",
+      "discipline": "TCM",
+      "focus": false,
+      "last12": {
+        "cancelled": 423,
+        "completed": 1582,
+        "rate": 21.1,
+        "newClient": 18,
+        "under24h": 51
+      },
+      "prior12": {
+        "cancelled": 395,
+        "completed": 2040,
+        "rate": 16.2,
+        "newClient": 18,
+        "under24h": 36
+      }
+    },
+    {
+      "name": "Kassandra Wilson",
+      "discipline": "Massage",
+      "focus": false,
+      "last12": {
+        "cancelled": 203,
+        "completed": 467,
+        "rate": 30.3,
+        "newClient": 1,
+        "under24h": 45
+      },
+      "prior12": {
+        "cancelled": 197,
+        "completed": 483,
+        "rate": 29,
+        "newClient": 1,
+        "under24h": 38
+      }
+    },
+    {
+      "name": "Tracy Schneider-Steeves",
+      "discipline": "Massage",
+      "focus": false,
+      "last12": {
+        "cancelled": 169,
+        "completed": 710,
+        "rate": 19.2,
+        "newClient": 5,
+        "under24h": 8
+      },
+      "prior12": {
+        "cancelled": 187,
+        "completed": 701,
+        "rate": 21.1,
+        "newClient": 1,
+        "under24h": 17
+      }
+    },
+    {
+      "name": "Mike Viani",
+      "discipline": "Osteopathy",
+      "focus": false,
+      "last12": {
+        "cancelled": 149,
+        "completed": 604,
+        "rate": 19.8,
+        "newClient": 9,
+        "under24h": 34
+      },
+      "prior12": {
+        "cancelled": 96,
+        "completed": 564,
+        "rate": 14.5,
+        "newClient": 18,
+        "under24h": 24
+      }
+    },
+    {
+      "name": "Brookelyn Brolly",
+      "discipline": "Massage",
+      "focus": true,
+      "last12": {
+        "cancelled": 62,
+        "completed": 243,
+        "rate": 20.3,
+        "newClient": 16,
+        "under24h": 12
+      },
+      "prior12": {
+        "cancelled": 45,
+        "completed": 220,
+        "rate": 17,
+        "newClient": 7,
+        "under24h": 8
+      }
+    },
+    {
+      "name": "Charlotte Tooth",
+      "discipline": "Massage",
+      "focus": true,
+      "last12": {
+        "cancelled": 42,
+        "completed": 116,
+        "rate": 26.6,
+        "newClient": 10,
+        "under24h": 12
+      },
+      "prior12": {
+        "cancelled": 10,
+        "completed": 51,
+        "rate": 16.4,
+        "newClient": 2,
+        "under24h": 3
+      }
+    },
+    {
+      "name": "Lindsey Stauffer",
+      "discipline": "Massage",
+      "focus": true,
+      "last12": {
+        "cancelled": 37,
+        "completed": 212,
+        "rate": 14.9,
+        "newClient": 3,
+        "under24h": 12
+      },
+      "prior12": {
+        "cancelled": 60,
+        "completed": 256,
+        "rate": 19,
+        "newClient": 4,
+        "under24h": 4
+      }
+    },
+    {
+      "name": "Meagan Brown",
+      "discipline": "Massage",
+      "focus": true,
+      "last12": {
+        "cancelled": 26,
+        "completed": 80,
+        "rate": 24.5,
+        "newClient": 0,
+        "under24h": 3
+      },
+      "prior12": {
+        "cancelled": 34,
+        "completed": 105,
+        "rate": 24.5,
+        "newClient": 0,
+        "under24h": 6
+      }
+    },
+    {
+      "name": "Laura Craig-Conn",
+      "discipline": "Massage",
+      "focus": false,
+      "last12": {
+        "cancelled": 25,
+        "completed": 102,
+        "rate": 19.7,
+        "newClient": 0,
+        "under24h": 7
+      },
+      "prior12": {
+        "cancelled": 3,
+        "completed": 15,
+        "rate": 16.7,
+        "newClient": 0,
+        "under24h": 1
+      }
+    },
+    {
+      "name": "Willow Blacker-STUDENT THERAPIST",
+      "discipline": "Massage",
+      "focus": false,
+      "last12": {
+        "cancelled": 11,
+        "completed": 41,
+        "rate": 21.2,
+        "newClient": 1,
+        "under24h": 4
+      },
+      "prior12": {
+        "cancelled": 0,
+        "completed": 0,
+        "rate": null,
+        "newClient": 0,
+        "under24h": 0
+      }
+    },
+    {
+      "name": "Tifila Henderson",
+      "discipline": "Massage",
+      "focus": false,
+      "last12": {
+        "cancelled": 11,
+        "completed": 71,
+        "rate": 13.4,
+        "newClient": 0,
+        "under24h": 2
+      },
+      "prior12": {
+        "cancelled": 0,
+        "completed": 0,
+        "rate": null,
+        "newClient": 0,
+        "under24h": 0
+      }
+    }
+  ],
+  "weekday": [
+    {
+      "day": "Sun",
+      "cancelled": 40,
+      "attended": 115,
+      "rate": 25.8
+    },
+    {
+      "day": "Mon",
+      "cancelled": 272,
+      "attended": 897,
+      "rate": 23.3
+    },
+    {
+      "day": "Tue",
+      "cancelled": 226,
+      "attended": 901,
+      "rate": 20.1
+    },
+    {
+      "day": "Wed",
+      "cancelled": 278,
+      "attended": 974,
+      "rate": 22.2
+    },
+    {
+      "day": "Thu",
+      "cancelled": 238,
+      "attended": 797,
+      "rate": 23
+    },
+    {
+      "day": "Fri",
+      "cancelled": 240,
+      "attended": 799,
+      "rate": 23.1
+    },
+    {
+      "day": "Sat",
+      "cancelled": 84,
+      "attended": 272,
+      "rate": 23.6
+    }
+  ],
+  "newClientOutcomes": {
+    "months": [
+      "2024-05",
+      "2024-06",
+      "2024-07",
+      "2024-08",
+      "2024-09",
+      "2024-10",
+      "2024-11",
+      "2024-12",
+      "2025-01",
+      "2025-02",
+      "2025-03",
+      "2025-04",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "newClients": {
+      "total": 588,
+      "arrived": 404,
+      "cancelled": 87,
+      "no_show": 6,
+      "rescheduled": 60,
+      "other": 31
+    },
+    "existingClients": {
+      "total": 6795,
+      "arrived": 4271,
+      "cancelled": 1291,
+      "no_show": 74,
+      "rescheduled": 681,
+      "other": 478
+    }
+  },
+  "lost": {
+    "asOf": "2026-12-05",
+    "firstMonth": "2025-01",
+    "lastMonth": "2026-11",
+    "total": 1346,
+    "lastCancelled": 323,
+    "lastNoShow": 15,
+    "byMonth": [
+      {
+        "month": "2025-01",
+        "total": 41,
+        "lastCancelled": 15,
+        "lastNoShow": 0
+      },
+      {
+        "month": "2025-02",
+        "total": 47,
+        "lastCancelled": 14,
+        "lastNoShow": 0
+      },
+      {
+        "month": "2025-03",
+        "total": 30,
+        "lastCancelled": 4,
+        "lastNoShow": 1
+      },
+      {
+        "month": "2025-04",
+        "total": 42,
+        "lastCancelled": 12,
+        "lastNoShow": 0
+      },
+      {
+        "month": "2025-05",
+        "total": 22,
+        "lastCancelled": 9,
+        "lastNoShow": 0
+      },
+      {
+        "month": "2025-06",
+        "total": 41,
+        "lastCancelled": 5,
+        "lastNoShow": 1
+      },
+      {
+        "month": "2025-07",
+        "total": 45,
+        "lastCancelled": 12,
+        "lastNoShow": 2
+      },
+      {
+        "month": "2025-08",
+        "total": 42,
+        "lastCancelled": 6,
+        "lastNoShow": 0
+      },
+      {
+        "month": "2025-09",
+        "total": 37,
+        "lastCancelled": 9,
+        "lastNoShow": 1
+      },
+      {
+        "month": "2025-10",
+        "total": 54,
+        "lastCancelled": 13,
+        "lastNoShow": 1
+      },
+      {
+        "month": "2025-11",
+        "total": 42,
+        "lastCancelled": 6,
+        "lastNoShow": 0
+      },
+      {
+        "month": "2025-12",
+        "total": 62,
+        "lastCancelled": 23,
+        "lastNoShow": 1
+      },
+      {
+        "month": "2026-01",
+        "total": 41,
+        "lastCancelled": 9,
+        "lastNoShow": 0
+      },
+      {
+        "month": "2026-02",
+        "total": 41,
+        "lastCancelled": 10,
+        "lastNoShow": 0
+      },
+      {
+        "month": "2026-03",
+        "total": 57,
+        "lastCancelled": 14,
+        "lastNoShow": 1
+      },
+      {
+        "month": "2026-04",
+        "total": 63,
+        "lastCancelled": 22,
+        "lastNoShow": 0
+      },
+      {
+        "month": "2026-05",
+        "total": 43,
+        "lastCancelled": 9,
+        "lastNoShow": 0
+      },
+      {
+        "month": "2026-06",
+        "total": 74,
+        "lastCancelled": 17,
+        "lastNoShow": 1
+      },
+      {
+        "month": "2026-07",
+        "total": 68,
+        "lastCancelled": 13,
+        "lastNoShow": 1
+      },
+      {
+        "month": "2026-08",
+        "total": 77,
+        "lastCancelled": 23,
+        "lastNoShow": 0
+      },
+      {
+        "month": "2026-09",
+        "total": 120,
+        "lastCancelled": 27,
+        "lastNoShow": 4
+      },
+      {
+        "month": "2026-10",
+        "total": 121,
+        "lastCancelled": 27,
+        "lastNoShow": 1
+      },
+      {
+        "month": "2026-11",
+        "total": 136,
+        "lastCancelled": 24,
+        "lastNoShow": 0
+      }
+    ],
+    "byStaff": [
+      {
+        "name": "Melissa Wecker",
+        "discipline": "TCM",
+        "total": 337,
+        "lastCancelled": 95,
+        "share": 28.2
+      },
+      {
+        "name": "Mike Viani",
+        "discipline": "Osteopathy",
+        "total": 234,
+        "lastCancelled": 49,
+        "share": 20.9
+      },
+      {
+        "name": "Brookelyn Brolly",
+        "discipline": "Massage",
+        "total": 162,
+        "lastCancelled": 38,
+        "share": 23.5
+      },
+      {
+        "name": "Charlotte Tooth",
+        "discipline": "Massage",
+        "total": 139,
+        "lastCancelled": 33,
+        "share": 23.7
+      },
+      {
+        "name": "Tracy Schneider-Steeves",
+        "discipline": "Massage",
+        "total": 105,
+        "lastCancelled": 28,
+        "share": 26.7
+      },
+      {
+        "name": "Lindsey Stauffer",
+        "discipline": "Massage",
+        "total": 148,
+        "lastCancelled": 23,
+        "share": 15.5
+      },
+      {
+        "name": "Kassandra Wilson",
+        "discipline": "Massage",
+        "total": 67,
+        "lastCancelled": 22,
+        "share": 32.8
+      },
+      {
+        "name": "Meagan Brown",
+        "discipline": "Massage",
+        "total": 63,
+        "lastCancelled": 14,
+        "share": 22.2
+      },
+      {
+        "name": "Laura Craig-Conn",
+        "discipline": "Massage",
+        "total": 44,
+        "lastCancelled": 11,
+        "share": 25
+      },
+      {
+        "name": "Tifila Henderson",
+        "discipline": "Massage",
+        "total": 32,
+        "lastCancelled": 5,
+        "share": 15.6
+      },
+      {
+        "name": "Willow Blacker-STUDENT THERAPIST",
+        "discipline": "Massage",
+        "total": 15,
+        "lastCancelled": 5,
+        "share": 33.3
+      }
+    ]
+  },
+  "sourceFiles": {
+    "appointments": [
+      "2026.04 12 month may 1 2025 to april 30 2026 Cancelled appointments.csv",
+      "2026.08 cancelled appointments May 1 2026 to Aug 31 2026.csv",
+      "2026.12 appointment status May 1 2024 to Apr 30 2025 all staff.csv",
+      "2026.12 appointment status Sep 1 2026 to Nov 30 2026.csv"
+    ],
+    "unscheduled": [
+      "unscheduled clients last visit 2025 as of 2026-12-05.csv",
+      "unscheduled clients last visit 2026 as of 2026-12-05.csv"
+    ]
+  }
+}

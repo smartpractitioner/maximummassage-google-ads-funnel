@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "build:monthly": "node scripts/build-monthly-report.mjs",
-    "build:seo": "node scripts/build-search-terms.mjs"
+    "build:seo": "node scripts/build-search-terms.mjs",
+    "build:cancellations": "node scripts/build-cancellations-report.mjs"
   },
   "dependencies": {
     "xlsx": "^0.18.5"

@@ -210,6 +210,34 @@ also wanted SEO as its own report in the library, not a tab inside the monthly r
 - A month the export only partly covers (e.g. starts on the 4th) is marked partial and isn't
   compared as if it were a full month.
 
+## Step 7 — Refresh the Cancellations report (Maximum Health only)
+
+`https://go.maximummassage.ca/reports/cancellations/` — trend since 2024, new vs. existing
+clients, notice given, reasons, per-practitioner rates, day of week, and clients who cancelled
+and never rebooked. **Maximum-only (Victor 2026-12-05: ad-hoc, not a factory piece).** Built
+because cancellations looked like they spiked from May 2025; the real cause was a filtered export
+(Gotcha #3), and the clinic wanted one place to watch cancellations going forward.
+
+**Inputs:**
+- The same `reports-workspace/data/cancellations/` files Step 1 already collects (nothing extra).
+- Completed visits come from `public/reports/monthly-report/data.json` — so **run this after
+  `npm run build:monthly`**, never before.
+- **One extra Jane export:** the **Unscheduled Client** report (clients with no future booking +
+  their last visit). Save to `reports-workspace/data/unscheduled-clients/` named with the export
+  date, e.g. `unscheduled clients last visit 2026 as of 2026-12-05.csv`. **Replace** the previous
+  month's file(s) (move them to `_archive/`) — it's a snapshot, not an accumulating log. The build
+  strips everything except last-visit date, state, treatment and staff on every run (allow-list —
+  it removes names, email, all phone columns and patient IDs).
+
+**Each month:** `npm run build:cancellations` → check the printed "last 12 mo rate" looks sane →
+commit `public/reports/cancellations/data.json` (and the unchanged rest) → push. Update the
+"Through <Month>" line on the Cancellations card in `public/reports/index.html`.
+
+**Why some views use fewer months:** new-client outcomes and day-of-week need every appointment
+status (came in / cancelled / no-show), which only the full Appointment Status exports carry —
+older "cancelled appointments" exports don't. Day of week deliberately does NOT use sales data:
+sales are dated by purchase date, which lands on the wrong weekday.
+
 ## Gotchas (learned the hard way — read before your first run)
 
 1. **Date-window mismatch.** The availability snapshots (shift/capacity hours) are only pulled

@@ -46,6 +46,14 @@ EHR build — either can be refreshed without the other. When the build prints "
 on page one", show the user that list and ask which to add; never add terms to their sheet
 without asking, and give new terms blank cells for earlier months.
 
+## The Cancellations report (same session, after the monthly build)
+
+After `npm run build:monthly`, run the SOP's **Step 7** (`npm run build:cancellations` →
+`public/reports/cancellations/data.json`). It needs one extra Jane export each month — the
+**Unscheduled Client** report — which replaces last month's copy in
+`reports-workspace/data/unscheduled-clients/`. Never run it before the monthly build: its rates
+use the monthly report's completed-visit counts.
+
 ## Explicitly out of scope here
 
 The "Focus-4 & Ad Funnel" tab on the same report page is a separate, mostly manual analysis
