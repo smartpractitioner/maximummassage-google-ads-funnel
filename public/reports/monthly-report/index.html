@@ -700,7 +700,13 @@ function App() {
             Revenue, Bookings & Cancellations
           </h1>
           <p style={{ fontSize:15, color:C.muted, maxWidth:560, lineHeight:1.7, margin:0 }}>
-            Data through <strong style={{ color:C.text }}>{data.dataThrough ? monthLabel(data.dataThrough) : "—"}</strong>
+            Data through <strong style={{ color:C.text }}>{(() => {
+              if (!data.dataThrough) return "—";
+              // Mid-month data (export run through "today") → show the exact day, not just the month.
+              const [y, m] = data.dataThrough.split("-").map(Number);
+              const monthEnd = `${data.dataThrough}-${String(new Date(y, m, 0).getDate()).padStart(2, "0")}`;
+              return data.lastDataDate && data.lastDataDate < monthEnd ? fmtDate(data.lastDataDate) : monthLabel(data.dataThrough);
+            })()}</strong>
             {data.updatedAt && <> · Updated {new Date(data.updatedAt).toLocaleDateString()}</>}
           </p>
         </div>

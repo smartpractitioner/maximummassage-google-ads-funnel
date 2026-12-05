@@ -263,7 +263,8 @@ async function confirmConfig(detected, config) {
   const known = new Set(detected);
   const focus = (config.focus || []).filter(n => known.has(n));
   const disc  = (config.inDiscipline || []).filter(n => known.has(n));
-  const newNames = detected.filter(n => !(config.focus || []).includes(n) && !(config.inDiscipline || []).includes(n));
+  const otherNames = (config.otherDisciplines || []).map(o => o.name);
+  const newNames = detected.filter(n => !(config.focus || []).includes(n) && !(config.inDiscipline || []).includes(n) && !otherNames.includes(n) && !(config.exclude || []).includes(n));
 
   console.log("\nPractitioners detected in this month's data:");
   for (const name of detected) {
@@ -279,7 +280,7 @@ async function confirmConfig(detected, config) {
     // Non-interactive: use config exactly as-is, don't overwrite. If names don't match the data,
     // segments will be empty and that's a signal the user needs to run interactively to classify.
     console.log("\n(non-interactive — using config as-is, no changes saved)");
-    return { focus: config.focus || [], inDiscipline: config.inDiscipline || [], exclude: config.exclude || [] };
+    return { ...config, focus: config.focus || [], inDiscipline: config.inDiscipline || [], exclude: config.exclude || [] };
   }
 
   const rl = createInterface({ input: process.stdin, output: process.stdout });
@@ -298,7 +299,7 @@ async function confirmConfig(detected, config) {
         if (wantF) newFocus.push(name);
         if (wantD) newDisc.push(name);
       }
-      const updated = { focus: newFocus, inDiscipline: newDisc, exclude: config.exclude || [] };
+      const updated = { ...config, focus: newFocus, inDiscipline: newDisc, exclude: config.exclude || [] };
       saveConfig(updated);
       console.log("  Saved updated config.");
       return updated;
@@ -307,7 +308,7 @@ async function confirmConfig(detected, config) {
     rl.close();
   }
 
-  const updated = { focus, inDiscipline: disc, exclude: config.exclude || [] };
+  const updated = { ...config, focus, inDiscipline: disc, exclude: config.exclude || [] };
   saveConfig(updated);
   return updated;
 }
@@ -349,10 +350,13 @@ function buildDaily(revenueRows, cancellationRows, predicateRevenue, predicateCa
 
 // Derive the date range that a snapshot window covers, inferred from `dataThrough` ("YYYY-MM").
 // Used to scope cancelled-hours counts to the same window the availability export implies.
-function snapshotWindowRange(dataThrough, months) {
+// Windows end on the last day of the dataThrough month — or on lastDate when the data
+// stops mid-month (an export run through "today" rather than a month-end).
+function snapshotWindowRange(dataThrough, months, lastDate) {
   const [y, m] = dataThrough.split("-").map(Number);
   const lastDay = new Date(y, m, 0).getDate(); // last day of month m
-  const endDate = `${dataThrough}-${String(lastDay).padStart(2, "0")}`;
+  const monthEnd = `${dataThrough}-${String(lastDay).padStart(2, "0")}`;
+  const endDate = lastDate && lastDate < monthEnd ? lastDate : monthEnd;
   let sy = y, sm = m - months + 1;
   while (sm < 1) { sm += 12; sy -= 1; }
   const startDate = `${sy}-${String(sm).padStart(2, "0")}-01`;
@@ -461,9 +465,9 @@ async function main() {
   const dataThrough = lastDate ? lastDate.slice(0, 7) : null;
 
   const snapshotRanges = dataThrough ? {
-    "1mo":  snapshotWindowRange(dataThrough, 1),
-    "4mo":  snapshotWindowRange(dataThrough, 4),
-    "12mo": snapshotWindowRange(dataThrough, 12),
+    "1mo":  snapshotWindowRange(dataThrough, 1, lastDate),
+    "4mo":  snapshotWindowRange(dataThrough, 4, lastDate),
+    "12mo": snapshotWindowRange(dataThrough, 12, lastDate),
   } : { "1mo": null, "4mo": null, "12mo": null };
 
   const buildAllSnapshots = (pred) => Object.fromEntries(
@@ -511,6 +515,24 @@ async function main() {
     };
   }
 
+  // Other-discipline practitioners (Maximum Health: osteopathy + TCM). Not counted in
+  // the massage totals, but given their own side-rail segment so the clinic can see
+  // whether the marketing work is moving their numbers too. Config shape:
+  //   "otherDisciplines": [{ "name": "<Staff Member as in the EHR>", "label": "Osteopathy" }]
+  const otherDisciplines = (config.otherDisciplines || [])
+    .filter(o => o && o.name && !exclude.has(o.name) && detected.includes(o.name));
+  for (const { name, label } of otherDisciplines) {
+    segments[name] = {
+      label: label ? `${label} — ${name}` : name,
+      daily: buildDaily(
+        revenue, cancellations,
+        (r) => { const s = r[COLS.revenue.staff]; return typeof s === "string" && s.trim() === name; },
+        (c) => { const s = c[COLS.cancellations.staff]; return typeof s === "string" && s.trim() === name; },
+      ),
+      snapshot: buildAllSnapshots((s) => s === name),
+    };
+  }
+
   // Whole clinic: everything except excluded staff (still includes product/no-staff
   // revenue rows since they belong to the clinic regardless of who delivered them).
   const notExcluded = (row, col) => {
@@ -534,6 +556,7 @@ async function main() {
     "focus-massage": segments["focus-massage"],
   };
   for (const n of focus) ordered[n] = segments[n];
+  for (const { name } of otherDisciplines) ordered[name] = segments[name];
 
   // Per-practitioner utilization for the pill-selector bucket chart — includes EVERY
   // practitioner detected (not just focus). Lets the UI toggle any staff member into
