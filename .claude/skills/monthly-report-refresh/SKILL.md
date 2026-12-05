@@ -38,6 +38,14 @@ don't duplicate its content here or let it drift out of sync.
 8. Tell the user plainly when it's done and live, same as you'd confirm any deploy — don't leave
    them wondering whether it worked.
 
+## The SEO report (same session, separate build)
+
+If the user also has a new Search Console export or updated search-terms sheet, run the SOP's
+**Step 6** (`npm run build:seo` → `public/reports/seo-report/data.json`). It's independent of the
+EHR build — either can be refreshed without the other. When the build prints "untracked searches
+on page one", show the user that list and ask which to add; never add terms to their sheet
+without asking, and give new terms blank cells for earlier months.
+
 ## Explicitly out of scope here
 
 The "Focus-4 & Ad Funnel" tab on the same report page is a separate, mostly manual analysis

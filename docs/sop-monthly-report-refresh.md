@@ -25,6 +25,13 @@ monthly data, which skews month-over-month comparisons and can desync the availa
 windows from the revenue/cancellation windows — see Gotcha #1 below.) Call that end date
 `<END>` (e.g. `2026-10-31` if today is mid-November).
 
+**Ending mid-month is allowed when the client wants the latest numbers** (Victor chose this
+2026-11-28, ending Nov 28). The build then ends every window on `<END>` instead of month-end and
+the header shows the exact day. Two rules still hold: all three report types end on the same
+`<END>`, and the hours windows start on the 1st of the month (12 months ending Nov 28 =
+Dec 1 → Nov 28; 4 months = Aug 1 → Nov 28; 1 month = Nov 1 → Nov 28). The current month's
+bars will be partial against a full prior-year month. The next refresh starts the day after `<END>`.
+
 For Maximum Health in Jane, the three reports are:
 
 | # | Jane report | What it's for | Date range to export |
@@ -101,12 +108,19 @@ check `git log` on this SOP for a note if it's changed):
     "Maela Gasiglia",
     "Paula Kent",
     "Front Desk"
+  ],
+  "otherDisciplines": [
+    { "name": "Mike Viani", "label": "Osteopathy" },
+    { "name": "Melissa Wecker", "label": "TCM" }
   ]
 }
 ```
 *(`focus` = the 4 highlighted therapists on the per-therapist tabs. `inDiscipline` = everyone who
 counts toward "All Massage" totals. `exclude` = staff who shouldn't appear in the report at all —
-left the clinic, non-massage role, admin accounts, etc. If a brand-new staff name shows up that
+left the clinic, non-massage role, admin accounts, etc. `otherDisciplines` = non-massage
+practitioners who get their own side-rail section (not counted in massage totals) — added
+2026-11-28 so Maximum Health can see whether the marketing work also moves osteopathy/TCM
+numbers; a Maximum-specific choice (Victor: ad-hoc, not factory). If a brand-new staff name shows up that
 isn't in any of these three lists, the build script will flag it as unclassified next step.)*
 
 ## Step 3 — Run the build
@@ -153,6 +167,49 @@ Cloudflare Pages auto-deploys from `main`; give it a minute, then open
 `https://go.maximummassage.ca/reports/monthly-report/` and confirm the "Data through" line at the
 top matches.
 
+## Step 6 — Refresh the SEO report (search terms + Search Console)
+
+The SEO report (`https://go.maximummassage.ca/reports/seo-report/`, listed in the report library)
+is a separate page with its own small build — it doesn't touch the EHR data and can be refreshed
+on its own. It answers: where does the website rank for the searches we care about, and who is
+searching for each therapist by name?
+
+**Why separate (decided 2026-12-05):** search positions come from Google Search Console, not the
+EHR, and re-running the interactive EHR build just to update rankings is slow and risky. Victor
+also wanted SEO as its own report in the library, not a tab inside the monthly report.
+
+**Inputs** (both in the gitignored workspace):
+
+| Folder | File | What it holds |
+| --- | --- | --- |
+| `reports-workspace/data/search-terms/` | The tracking workbook (newest `.xlsx` wins) | Sheet **Terms**: `Term \| Url Showing \| Group \| <one column per month>`. Month cells are optional once monthly exports exist (they override them); without an export, a cell = Search Console **average position** that month (lower = better), `n/a` or `0` = not ranking, **blank = not tracked yet**. Sheet **Practitioners**: `Practitioner \| Name searches \| Profile pages` — comma-separated *exact* searches and page paths (old redirected URLs too). Optional sheet **Totals** (`Month \| Clicks \| Impressions`) overrides the export's totals for a month. Optional sheet **Service pages** (`Service \| Page`): the service pages to show rankings for. Optional sheet **Milestones** (`Date \| Note`): site changes to mark on the weekly clicks chart (e.g. "New page titles live"). Optional sheet **Ignore**: words to leave out of new-term suggestions (brand names, "hiring"). |
+| `reports-workspace/data/search-console/monthly/` | One Search Console export **per month** | The source of truth for each tracked search's monthly position and that month's clicks/impressions. A search missing from a month's export = not showing that month. |
+| `reports-workspace/data/search-console/` | Search Console export (newest wins) | Search Console → Performance → **Export → Download Excel**. Use **Last 3 months**. Supplies monthly clicks/impressions, the weekly clicks trend (full weeks only), therapist name searches, profile-page and service-page stats, and phone vs computer. |
+
+**Each month:**
+
+1. In Search Console → Performance, set **Date → Custom** to **last month only** (e.g. Nov 1–30),
+   **Export → Download Excel**, and save it into `reports-workspace/data/search-console/monthly/`.
+   That one file gives every tracked search's position for the month — no typing positions by hand.
+   (Missing a month? Export it the same way; each file must cover exactly one full month.)
+2. Also export **Last 3 months** into `reports-workspace/data/search-console/` (therapist name
+   searches, service pages, phone vs computer, weekly trend).
+3. Run `npm run build:seo`. It prints the page-one count, monthly totals, and a list of
+   **untracked searches already on page one** — review it and add real ones to the Terms sheet
+   (term + group; month cells can stay blank, the monthly exports fill them). Skip brand names,
+   phone numbers, job searches, first-name-only searches; add noise words to **Ignore**.
+4. Open `public/reports/seo-report/` locally (any static server) and check it reads right.
+5. Commit `public/reports/seo-report/data.json` and push (same rules as Step 5). Update the
+   "Through <Month>" line on the SEO card in `public/reports/index.html`.
+
+**Notes:**
+- Therapist name searches and profile pages cover the export's whole date range (3 months), not a
+  single month — Search Console's Excel export doesn't split queries by month.
+- Name searches use **exact** matches on purpose: first-name-only searches ("laura massage",
+  "charlotte massage") mostly belong to other businesses or places.
+- A month the export only partly covers (e.g. starts on the 4th) is marked partial and isn't
+  compared as if it were a full month.
+
 ## Gotchas (learned the hard way — read before your first run)
 
 1. **Date-window mismatch.** The availability snapshots (shift/capacity hours) are only pulled
@@ -167,7 +224,12 @@ top matches.
    `ehr-revenue/` and `cancellations/` gets summed together, accidentally adding two exports that
    cover the same dates inflates revenue and bookings. Check the date range in the filename
    against what's already there before saving a new one.
-3. **A full appointment-status export includes future bookings.** Appointments scheduled for
+3. **Exported past month-end by mistake?** Revenue and appointment-status files can be trimmed
+   back to `<END>` row-by-row (filter on `Purchase Date` / `start_at`). The three Hours Scheduled
+   vs. Booked files cannot — they're pre-summed totals for the whole range — so re-pull them.
+   Also compare the three hours files before using them: if two are byte-identical, Jane kept
+   the previous date range on one of them (happened 2026-11-28).
+4. **A full appointment-status export includes future bookings.** Appointments scheduled for
    days after your export date will be in the cancellations file with a status that isn't
    `cancelled` yet — harmless (the build script only counts rows where `state == "cancelled"`),
    but don't be alarmed seeing dates past "today" in that file.

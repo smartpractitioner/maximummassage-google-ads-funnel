@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
+<title>SEO Report · Maximum Massage Therapy</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<script data-cfasync="false" src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
+<script data-cfasync="false" src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
+<script data-cfasync="false" src="https://cdnjs.cloudflare.com/ajax/libs/prop-types/15.8.1/prop-types.min.js"></script>
+<script data-cfasync="false" src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.2/babel.min.js"></script>
+<script data-cfasync="false" src="https://cdnjs.cloudflare.com/ajax/libs/recharts/2.8.0/Recharts.min.js"></script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { background: #F7F4EF; font-family: 'DM Sans', sans-serif; }
+  button { cursor: pointer; border: none; outline: none; font-family: inherit; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; padding: 8px 10px; font-size: 14px; }
+
+  .rail {
+    position: fixed; left: 0; top: 0; bottom: 0; width: 240px;
+    padding: 28px 16px 24px 20px; background: transparent;
+    overflow-y: auto; z-index: 20;
+  }
+  .rail-inner {
+    background: rgba(255, 255, 255, 0.55); backdrop-filter: blur(8px);
+    border: 1px solid #E8E1D6; border-radius: 14px;
+    padding: 22px 18px; box-shadow: 0 4px 24px rgba(45, 82, 66, 0.08);
+  }
+  .rail-brand {
+    font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 700;
+    color: #1A1A1A; line-height: 1.15; margin-bottom: 4px;
+  }
+  .rail-brand-sub {
+    font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: #B8913F; font-weight: 700; margin-bottom: 26px;
+  }
+  .rail-section { margin-bottom: 22px; }
+  .rail-label {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: #B8913F; margin-bottom: 10px;
+  }
+  .rail-btn {
+    display: block; width: 100%; text-align: left; padding: 7px 12px;
+    border-radius: 18px; font-size: 14px; font-weight: 600;
+    margin-bottom: 3px; background: transparent; color: #6B6459;
+    transition: all 0.12s;
+  }
+  .rail-btn:hover { background: #F7F4EF; color: #1A1A1A; }
+  .rail-btn-active { background: #2D5242; color: #FFFFFF; }
+  .rail-btn-active:hover { background: #2D5242; color: #FFFFFF; }
+  .rail-window {
+    display: flex; align-items: center; gap: 8px; margin-top: 4px;
+  }
+  .rail-window-label { font-size: 13px; color: #1A1A1A; font-weight: 600; flex: 1; text-align: center; }
+  .rail-prior { font-size: 12px; color: #6B6459; margin-top: 6px; line-height: 1.4; }
+
+  .report-content { margin-left: 240px; padding: 40px 28px; }
+  .report-content-inner { max-width: 920px; margin: 0 auto; }
+
+  .date-input {
+    display: block; width: 100%; padding: 7px 10px; margin-bottom: 8px;
+    border-radius: 8px; border: 1px solid #E8E1D6; background: #FFFFFF;
+    font-family: inherit; font-size: 14px; color: #1A1A1A; cursor: pointer;
+  }
+  .date-input:focus { outline: none; border-color: #2D5242; }
+  .date-label { font-size: 12px; font-weight: 600; color: #6B6459; margin-bottom: 3px; }
+
+  .pill-row { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; }
+  .pill {
+    padding: 5px 11px; border-radius: 16px; font-size: 13px; font-weight: 600;
+    border: 1px solid transparent; background: #EDE9E3; color: #6B6459;
+    transition: all 0.12s;
+  }
+  .pill:hover { background: #E0DACE; color: #1A1A1A; }
+  .pill-active { background: #2D5242; color: #FFFFFF; border-color: #2D5242; }
+  .pill-active:hover { background: #2D5242; color: #FFFFFF; }
+
+  .chart-title { font-size: 40px; font-weight: 700; color: #1A1A1A; font-family: 'Cormorant Garamond', serif; line-height: 1.1; }
+  .chart-subtitle { font-size: 14px; color: #6B6459; margin-top: 6px; line-height: 1.5; }
+
+  @media (max-width: 900px) {
+    .rail {
+      position: static; width: auto; height: auto;
+      padding: 12px 16px; overflow-y: visible;
+    }
+    .rail-inner { padding: 14px 16px; }
+    .rail-brand { display: inline-block; margin-right: 16px; }
+    .rail-brand-sub { display: inline-block; margin-bottom: 10px; }
+    .rail-section { margin-bottom: 14px; }
+    .rail-btn { display: inline-block; width: auto; margin-right: 4px; }
+    .report-content { margin-left: 0; padding: 20px 16px; }
+  }
+</style>
+</head>
+<body>
+<div id="root"></div>
+
+<script type="text/babel" data-cfasync="false">
+const { useState, useEffect, useMemo } = React;
+const {
+  BarChart, Bar, LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip,
+  Legend, ResponsiveContainer, LabelList, ReferenceLine
+} = Recharts;
+
+const C = {
+  bg: "#F7F4EF", card: "#FFFFFF",
+  green: "#2D5242", greenLight: "#3D6B56", greenPale: "#EAF0EC",
+  gold: "#B8913F", goldLight: "#F0E4C6",
+  empty: "#D9CFC3", text: "#1A1A1A", muted: "#6B6459",
+  accent: "#C4653A", cancelled: "#C4653A",
+};
+
+const MONTH_LABELS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const SNAPSHOT_LABELS = { "1mo": "Last month", "4mo": "Last 4 months", "12mo": "Last 12 months" };
+const monthLabel = (ym) => {
+  const [y, m] = ym.split("-").map(Number);
+  return `${MONTH_LABELS[m-1]} '${String(y).slice(2)}`;
+};
+const shiftYear = (ym, delta) => {
+  const [y, m] = ym.split("-").map(Number);
+  return `${y + delta}-${String(m).padStart(2, "0")}`;
+};
+const fmtMoney = (v) => {
+  if (v == null) return "—";
+  if (Math.abs(v) >= 1000) return `$${(v/1000).toFixed(1)}k`;
+  return `$${v}`;
+};
+const fmtNum = (v) => v == null ? "—" : v.toLocaleString();
+const pct = (cur, prior) => {
+  if (prior == null || prior === 0) return null;
+  return ((cur - prior) / prior) * 100;
+};
+
+const KPI = ({ label, value, delta, accent, hint }) => {
+  const isUp = delta != null && delta >= 0;
+  const deltaColor = delta == null ? C.muted : (isUp ? C.green : C.accent);
+  return (
+    <div style={{ background:C.card, borderRadius:14, padding:"22px 18px", flex:1, minWidth:160, boxShadow:"0 2px 12px rgba(0,0,0,0.06)", border:"1px solid rgba(0,0,0,0.06)", borderTop:`3px solid ${accent||C.green}` }}>
+      <div style={{ fontSize:13, fontWeight:700, color:C.text, letterSpacing:"0.06em", textTransform:"uppercase", marginBottom:10 }}>{label}</div>
+      <div style={{ fontFamily:"'Cormorant Garamond',serif", fontSize:34, fontWeight:700, color:accent||C.green, lineHeight:1, marginBottom:8 }}>{value}</div>
+      <div style={{ fontSize:14, color:deltaColor, fontWeight:600 }}>
+        {delta == null ? "No prior-period data" : `${isUp ? "▲" : "▼"} ${Math.abs(delta).toFixed(1)}% vs. prior period`}
+      </div>
+      {hint && <div style={{ fontSize:13, color:C.muted, marginTop:6, lineHeight:1.5 }}>{hint}</div>}
+    </div>
+  );
+};
+
+// --- Section-1 KPI (capacity-report visual idiom: big serif number, pastel bg, optional accent border) ---
+const SectionKPI = ({ label, value, sub, color, accent }) => (
+  <div style={{
+    background: color || C.card, borderRadius: 14, padding: "22px 18px",
+    flex: 1, minWidth: 140, boxShadow: "0 2px 12px rgba(0,0,0,0.06)",
+    border: "1px solid rgba(0,0,0,0.06)",
+    borderTop: accent ? `3px solid ${accent}` : undefined,
+  }}>
+    <div style={{ fontFamily:"'Cormorant Garamond',serif", fontSize:36, fontWeight:700, color:accent||C.green, lineHeight:1, marginBottom:6 }}>{value}</div>
+    <div style={{ fontSize:14, fontWeight:700, color:C.text, letterSpacing:"0.04em", textTransform:"uppercase", marginBottom: sub?4:0 }}>{label}</div>
+    {sub && <div style={{ fontSize:13, color:C.muted, lineHeight:1.5 }}>{sub}</div>}
+  </div>
+);
+
+function fmtDate(d) {
+  if (!d) return "—";
+  const [y, m, day] = d.split("-").map(Number);
+  return `${MONTH_LABELS[m-1]} ${day}, ${y}`;
+}
+
+// --- Search Rankings page --------------------------------------------------------
+// Data: search-terms.json from scripts/build-search-terms.mjs (Search Console average
+// position per tracked search, per month; null = not ranking). Generic across clients:
+// groups come from the sheet's optional Group column, totals from its optional Totals sheet.
+const POS_BUCKETS = [
+  { max: 3,        bg: C.green,     fg: "#fff",    label: "Top 3" },
+  { max: 10,       bg: C.greenPale, fg: C.green,   label: "Page one (4–10)" },
+  { max: 20,       bg: C.goldLight, fg: "#8A6A24", label: "Page two (11–20)" },
+  { max: Infinity, bg: "#F1ECE6",   fg: C.muted,   label: "Further back (21+)" },
+];
+const fmtPos = (p) => Number.isInteger(p) ? String(p) : p.toFixed(1);
+
+// `tracked === false` = blank cell in the sheet: the term wasn't being checked that month yet.
+const isTracked = (t, i) => !t.tracked || t.tracked[i] !== false;
+
+function PosPill({ p, tracked = true, imp = null }) {
+  if (!tracked) return <span title="Not tracked yet" style={{ color:"#C9C0B4", fontSize:13 }}>·</span>;
+  if (p == null) return <span title="Not ranking" style={{ color:C.muted, fontSize:14 }}>—</span>;
+  const b = POS_BUCKETS.find(x => p <= x.max);
+  return (
+    <span title={imp != null ? `Shown ${imp} time${imp === 1 ? "" : "s"} that month` : undefined} style={{ display:"inline-block", minWidth:38, padding:"3px 8px", borderRadius:999, background:b.bg, color:b.fg, fontSize:13.5, fontWeight:700, textAlign:"center" }}>
+      {fmtPos(p)}
+    </span>
+  );
+}
+
+// Compare a term's last two months. Lower position = better.
+function termChange(t, cur, prev) {
+  const a = prev >= 0 ? t.positions[prev] : null, b = t.positions[cur];
+  if (prev < 0) return { kind: "none" };
+  if (!isTracked(t, prev)) return { kind: isTracked(t, cur) ? "added" : "none" }; // newly tracked, not a win
+  if (a == null && b == null) return { kind: "none" };
+  if (a == null) return { kind: "new" };
+  if (b == null) return { kind: "dropped", was: a };
+  const diff = Math.round((a - b) * 10) / 10;
+  return { kind: diff > 0 ? "up" : diff < 0 ? "down" : "same", diff: Math.abs(diff), from: a, to: b };
+}
+
+function ChangeCell({ ch }) {
+  const s = { fontSize:13.5, fontWeight:700, whiteSpace:"nowrap" };
+  switch (ch.kind) {
+    case "up":      return <span style={{ ...s, color:C.green }}>▲ {fmtPos(ch.diff)}</span>;
+    case "down":    return <span style={{ ...s, color:C.accent }}>▼ {fmtPos(ch.diff)}</span>;
+    case "new":     return <span style={{ ...s, color:C.green }}>New</span>;
+    case "added":   return <span style={{ ...s, color:C.muted, fontWeight:600 }}>Newly tracked</span>;
+    case "dropped": return <span style={{ ...s, color:C.accent }}>Dropped off</span>;
+    case "same":    return <span style={{ ...s, color:C.muted, fontWeight:600 }}>No change</span>;
+    default:        return <span style={{ color:C.muted }}>—</span>;
+  }
+}
+
+function pagePath(url) {
+  if (!url) return null;
+  try { const p = new URL(url).pathname; return p === "/" ? "Home page" : p; } catch { return url; }
+}
+
+function SearchTab({ S }) {
+  const n = S.months.length, cur = n - 1, prev = n - 2;
+  const curLabel = monthLabel(S.months[cur]);
+  const prevLabel = prev >= 0 ? monthLabel(S.months[prev]) : null;
+  const firstLabel = monthLabel(S.months[0]);
+  const onPageOne = (i) => S.terms.filter(t => t.positions[i] != null && t.positions[i] <= 10).length;
+  const rankingIn = (i) => S.terms.filter(t => t.positions[i] != null).length;
+
+  const changes = S.terms.map(t => ({ t, ch: termChange(t, cur, prev) }));
+  const count = (k) => changes.filter(c => c.ch.kind === k).length;
+  const gains = changes.filter(c => c.ch.kind === "up").sort((x, y) => y.ch.diff - x.ch.diff).slice(0, 3);
+  const dropped = changes.filter(c => c.ch.kind === "dropped");
+
+  // Like-for-like: compare first month vs now only over terms tracked since the first month,
+  // so adding terms later can't inflate (or deflate) the trend.
+  const since = S.terms.filter(t => isTracked(t, 0));
+  const pageOneOf = (list, i) => list.filter(t => t.positions[i] != null && t.positions[i] <= 10).length;
+  const thenP1 = pageOneOf(since, 0), nowP1 = pageOneOf(since, cur);
+  const added = count("added");
+
+  const bullets = [];
+  bullets.push(`Showing up at all for ${rankingIn(cur)} of ${S.terms.length} tracked searches.`);
+  if (n > 1 && since.length) {
+    // Direction follows the data rather than assuming progress.
+    const dir = nowP1 > thenP1 ? `up from ${thenP1}` : nowP1 < thenP1 ? `down from ${thenP1}` : `the same as`;
+    const scope = since.length === S.terms.length ? "" : ` (of the ${since.length} searches tracked since ${firstLabel})`;
+    bullets.push(`${nowP1} on page one now, ${dir} in ${firstLabel}${scope}.`);
+  }
+  if (prev >= 0) bullets.push(`Since ${prevLabel}: ${count("up")} moved up, ${count("down")} slipped, ${count("new")} started ranking${added ? `, ${added} newly tracked` : ""}.`);
+  if (gains.length) bullets.push(`Biggest gains: ${gains.map(g => `"${g.t.term}" ${fmtPos(g.ch.from)} → ${fmtPos(g.ch.to)}`).join(", ")}.`);
+  if (dropped.length) bullets.push(`Dropped off this month: ${dropped.map(d => `"${d.t.term}" (was ${fmtPos(d.ch.was)})`).join(", ")}.`);
+
+  // Groups in first-seen order; within a group, best current position first, not-ranking last.
+  const groups = [];
+  for (const t of S.terms) {
+    const g = t.group || "Tracked searches";
+    let e = groups.find(x => x.name === g);
+    if (!e) groups.push(e = { name: g, terms: [] });
+    e.terms.push(t);
+  }
+  const sortKey = (t) => t.positions[cur] == null ? Infinity : t.positions[cur];
+  groups.forEach(g => g.terms.sort((a, b) => sortKey(a) - sortKey(b)));
+
+  const tot = (m) => (S.totals || []).find(x => x.month === m);
+  const totCur = tot(S.months[cur]), totPrev = prev >= 0 ? tot(S.months[prev]) : null;
+
+  const th = { textAlign:"left", fontSize:12, fontWeight:700, letterSpacing:"0.06em", textTransform:"uppercase", color:C.muted, padding:"8px 10px", borderBottom:`2px solid ${C.greenPale}`, whiteSpace:"nowrap" };
+  const td = { padding:"9px 10px", borderBottom:"1px solid rgba(0,0,0,0.06)", fontSize:14, color:C.text, verticalAlign:"middle" };
+
+  return (
+    <>
+      {/* HEADER */}
+      <div style={{ marginBottom:28, borderLeft:`4px solid ${C.green}`, paddingLeft:20 }}>
+        <div style={{ fontSize:13, fontWeight:700, letterSpacing:"0.12em", textTransform:"uppercase", color:C.gold, marginBottom:10 }}>Google Search</div>
+        <h1 style={{ fontFamily:"'Cormorant Garamond',serif", fontSize:38, fontWeight:700, color:C.text, lineHeight:1.2, margin:"0 0 12px" }}>
+          Where We Show Up on Google
+        </h1>
+        <p style={{ fontSize:15, color:C.muted, maxWidth:640, lineHeight:1.7, margin:0 }}>
+          The searches we track each month and where the website ranks for them, from Google Search Console.
+          Lower is better: positions 1–10 are page one. Data through <strong style={{ color:C.text }}>{curLabel}</strong>.
+        </p>
+      </div>
+
+      <div style={{ display:"flex", gap:12, flexWrap:"wrap", marginBottom:20 }}>
+        <SectionKPI label="On page one" value={`${onPageOne(cur)} / ${S.terms.length}`} sub={n > 1 && since.length === S.terms.length ? `${onPageOne(0)} in ${firstLabel}` : curLabel} color={C.greenPale} accent={C.green} />
+        {prev >= 0 && <SectionKPI label="Moved up" value={count("up")} sub={`since ${prevLabel}`} accent={C.green} />}
+        {prev >= 0 && <SectionKPI label="Started ranking" value={count("new")} sub={`not showing in ${prevLabel}`} accent={C.gold} />}
+        {prev >= 0 && <SectionKPI label="Slipped" value={count("down") + count("dropped")} sub={`since ${prevLabel}`} accent={C.accent} />}
+      </div>
+
+      {totCur && (totCur.clicks != null || totCur.impressions != null) && (
+        <div style={{ display:"flex", gap:12, flexWrap:"wrap", marginBottom:20 }}>
+          {totCur.clicks != null && <KPI label={`Clicks from Google · ${curLabel}`} value={fmtNum(totCur.clicks)} delta={totPrev && totPrev.clicks ? pct(totCur.clicks, totPrev.clicks) : null} hint="People who clicked through to the website from a Google search" />}
+          {totCur.impressions != null && <KPI label={`Times shown · ${curLabel}`} value={fmtNum(totCur.impressions)} delta={totPrev && totPrev.impressions ? pct(totCur.impressions, totPrev.impressions) : null} accent={C.gold} hint="How often the website appeared in Google results" />}
+        </div>
+      )}
+
+      {S.weekly && S.weekly.length > 1 && <WeeklyTrendCard S={S} />}
+
+      <Card
+        id="search-terms"
+        title="Tracked Searches"
+        subtitle={`Average Google position each month · ${S.terms.length} searches · ${firstLabel} – ${curLabel}`}
+        summary={bullets.length ? { headline: `${onPageOne(cur)} of ${S.terms.length} tracked searches are on page one of Google in ${curLabel}`, bullets } : null}
+      >
+        <div style={{ display:"flex", gap:14, flexWrap:"wrap", marginBottom:16 }}>
+          {POS_BUCKETS.map(b => (
+            <div key={b.label} style={{ display:"flex", alignItems:"center", gap:6 }}>
+              <span style={{ width:12, height:12, borderRadius:999, background:b.bg, border:"1px solid rgba(0,0,0,0.08)" }} />
+              <span style={{ fontSize:13, color:C.muted }}>{b.label}</span>
+            </div>
+          ))}
+          <div style={{ fontSize:13, color:C.muted }}>— not showing</div>
+          {S.terms.some(t => t.tracked && t.tracked.includes(false)) && <div style={{ fontSize:13, color:C.muted }}>· not tracked yet</div>}
+        </div>
+
+        {groups.map(g => (
+          <div key={g.name} style={{ marginBottom:22 }}>
+            {groups.length > 1 && <div style={{ fontSize:15, fontWeight:700, color:C.green, margin:"6px 0 6px" }}>{g.name}</div>}
+            <div style={{ overflowX:"auto" }}>
+              <table style={{ width:"100%", borderCollapse:"collapse", minWidth:560 }}>
+                <thead>
+                  <tr>
+                    <th style={th}>Search</th>
+                    {S.months.map(m => <th key={m} style={{ ...th, textAlign:"center" }}>{monthLabel(m)}</th>)}
+                    <th style={th}>{prevLabel ? `vs ${prevLabel}` : "Change"}</th>
+                    <th style={th}>Page showing</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {g.terms.map(t => (
+                    <tr key={t.term}>
+                      <td style={{ ...td, fontWeight:600 }}>{t.term}</td>
+                      {t.positions.map((p, i) => <td key={i} style={{ ...td, textAlign:"center" }}><PosPill p={p} tracked={isTracked(t, i)} imp={t.impressions ? t.impressions[i] : null} /></td>)}
+                      <td style={td}><ChangeCell ch={termChange(t, cur, prev)} /></td>
+                      <td style={{ ...td, fontSize:13, color:C.muted }}>
+                        {t.url ? <a href={t.url} target="_blank" rel="noopener" style={{ color:C.greenLight }}>{pagePath(t.url)}</a> : "—"}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        ))}
+
+        <div style={{ fontSize:13, color:C.muted, lineHeight:1.6, maxWidth:680 }}>
+          Position is Google Search Console's average for that search over the month, across everyone who saw the website
+          for it, wherever they searched from. "—" means the website didn't show up for that search that month. A search that's
+          only shown a few times a month can swing a lot from one month to the next; hover a position to see how often
+          it was shown. Updated {fmtDate(S.updatedAt.slice(0, 10))}.
+        </div>
+      </Card>
+
+      {S.servicePages && S.servicePages.length > 0 && <ServicePagesCard S={S} th={th} td={td} />}
+      {S.practitioners && S.practitioners.length > 0 && <NameSearchCard S={S} th={th} td={td} />}
+      {S.devices && S.devices.length > 0 && <DeviceCard S={S} />}
+    </>
+  );
+}
+
+// Therapist name searches + profile pages, from the Search Console export's Queries and Pages
+// sheets over the export's whole date range (not monthly).
+function NameSearchCard({ S, th, td }) {
+  const P = [...S.practitioners].sort((a, b) =>
+    (b.nameSearches.impressions - a.nameSearches.impressions) || (b.profile.impressions - a.profile.impressions));
+  const per = S.searchConsole && S.searchConsole.period;
+  const periodLabel = per ? `${fmtDate(per.from)} – ${fmtDate(per.to)}` : "the export's date range";
+
+  const searched = P.filter(p => p.nameSearches.impressions > 0);
+  const top3 = searched.slice(0, 3);
+  const topClick = [...P].sort((a, b) => (b.nameSearches.clicks + b.profile.clicks) - (a.nameSearches.clicks + a.profile.clicks))[0];
+  const hidden = P.filter(p => p.profile.impressions === 0);
+
+  const bullets = [];
+  if (top3.length) bullets.push(`Most searched by name: ${top3.map(p => `${p.name} (${fmtNum(p.nameSearches.impressions)})`).join(", ")}.`);
+  if (topClick && topClick.nameSearches.clicks + topClick.profile.clicks > 0)
+    bullets.push(`Most clicks: ${topClick.name}, with ${fmtNum(topClick.nameSearches.clicks)} from name searches and ${fmtNum(topClick.profile.clicks)} to their profile page.`);
+  bullets.push(`${searched.length} of ${P.length} have people searching their name.`);
+  if (hidden.length) bullets.push(`Profile page not showing in Google yet: ${hidden.map(p => p.name).join(", ")}.`);
+
+  const num = (v) => v ? fmtNum(v) : <span style={{ color:C.muted }}>—</span>;
+  const posCell = (v) => v == null ? <span style={{ color:C.muted }}>—</span> : <PosPill p={v} />;
+
+  return (
+    <Card
+      id="name-searches"
+      title="Therapist Name Searches"
+      subtitle={`People searching for a therapist by name, and how often each profile page shows up · ${periodLabel}`}
+      summary={{ headline: top3.length ? `${top3[0].name} is the most searched-for therapist` : "Therapist name searches", bullets }}
+    >
+      <div style={{ overflowX:"auto" }}>
+        <table style={{ width:"100%", borderCollapse:"collapse", minWidth:640 }}>
+          <thead>
+            <tr>
+              <th style={th} rowSpan={2}>Therapist</th>
+              <th style={{ ...th, textAlign:"center", borderBottom:"none" }} colSpan={3}>Searches for their name</th>
+              <th style={{ ...th, textAlign:"center", borderBottom:"none" }} colSpan={3}>Their profile page</th>
+            </tr>
+            <tr>
+              {["Times shown","Clicks","Position","Times shown","Clicks","Position"].map((h, i) => <th key={i} style={{ ...th, textAlign:"center" }}>{h}</th>)}
+            </tr>
+          </thead>
+          <tbody>
+            {P.map(p => (
+              <tr key={p.name}>
+                <td style={{ ...td, fontWeight:600 }}>{p.name}</td>
+                <td style={{ ...td, textAlign:"center" }} title={p.nameSearches.queries.map(q => `"${q.query}": ${q.impressions} shown, ${q.clicks} clicks`).join("\n") || "No name searches"}>{num(p.nameSearches.impressions)}</td>
+                <td style={{ ...td, textAlign:"center" }}>{num(p.nameSearches.clicks)}</td>
+                <td style={{ ...td, textAlign:"center" }}>{posCell(p.nameSearches.position)}</td>
+                <td style={{ ...td, textAlign:"center" }}>{num(p.profile.impressions)}</td>
+                <td style={{ ...td, textAlign:"center" }}>{num(p.profile.clicks)}</td>
+                <td style={{ ...td, textAlign:"center" }}>{posCell(p.profile.position)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <div style={{ fontSize:13, color:C.muted, lineHeight:1.6, maxWidth:680, marginTop:14 }}>
+        From Google Search Console, {periodLabel}. "Times shown" is how often the website appeared in Google for that
+        therapist's name (spelling variants included) or for their profile page; "Position" is the average spot it
+        appeared in. Profile pages include old web addresses that now forward to the new page. Hover a name-search
+        count to see the exact searches.
+      </div>
+    </Card>
+  );
+}
+
+// --- Weekly clicks trend (full Monday-start weeks only; see build-search-terms.mjs) ---
+const fmtWeek = (d) => { const [y, m, day] = d.split("-").map(Number); return `${MONTH_LABELS[m-1]} ${day}`; };
+
+function WeeklyTrendCard({ S }) {
+  const W = S.weekly.map(w => ({ ...w, label: fmtWeek(w.week) }));
+  const k = Math.min(4, Math.floor(W.length / 2));
+  const avg = (arr) => arr.reduce((s, w) => s + w.clicks, 0) / arr.length;
+  const early = avg(W.slice(0, k)), late = avg(W.slice(-k));
+  const change = pct(late, early);
+  const best = W.reduce((a, b) => b.clicks > a.clicks ? b : a);
+  // Milestones snap to the week they fall in (weeks start Monday).
+  const weekOf = (d) => { const dt = new Date(d + "T00:00:00Z"); dt.setUTCDate(dt.getUTCDate() - ((dt.getUTCDay() + 6) % 7)); return dt.toISOString().slice(0, 10); };
+  const marks = (S.milestones || []).map(m => ({ ...m, wk: weekOf(m.date) })).filter(m => W.some(w => w.week === m.wk));
+
+  const bullets = [
+    `Last ${k} weeks averaged ${Math.round(late)} clicks a week, vs ${Math.round(early)} in the first ${k} weeks (${change >= 0 ? "+" : ""}${change.toFixed(0)}%).`,
+    `Best week: ${best.label}, with ${best.clicks} clicks.`,
+    ...marks.map(m => `${fmtDate(m.date)}: ${m.note} (dashed line).`),
+  ];
+  return (
+    <Card id="weekly-clicks" title="Weekly Clicks from Google"
+      subtitle={`People clicking through to the website from a Google search, per week · ${fmtWeek(W[0].week)} – ${fmtWeek(W[W.length-1].week)}`}
+      summary={{ headline: `Clicks from Google are ${change >= 0 ? "trending up" : "trending down"}: ${change >= 0 ? "+" : ""}${change.toFixed(0)}% comparing the last ${k} weeks with the first ${k}`, bullets }}>
+      <ResponsiveContainer width="100%" height={260}>
+        <LineChart data={W} margin={{ top: 16, right: 16, left: 0, bottom: 0 }}>
+          <CartesianGrid stroke="#EDE9E3" vertical={false} />
+          <XAxis dataKey="label" tick={{ fontSize: 12, fill: C.muted }} tickLine={false} axisLine={{ stroke: "#E0DACE" }} interval={1} />
+          <YAxis tick={{ fontSize: 12, fill: C.muted }} tickLine={false} axisLine={false} width={36} allowDecimals={false} domain={[0, "auto"]} />
+          <Tooltip formatter={(v) => [`${v} clicks`, "Week of"]} labelFormatter={(l) => `Week of ${l}`} />
+          {marks.map(m => <ReferenceLine key={m.date} x={fmtWeek(m.wk)} stroke={C.gold} strokeDasharray="4 3" />)}
+          <Line type="monotone" dataKey="clicks" stroke={C.green} strokeWidth={2.5} dot={{ r: 3.5, fill: C.green }} activeDot={{ r: 5 }} />
+        </LineChart>
+      </ResponsiveContainer>
+      <div style={{ fontSize:13, color:C.muted, lineHeight:1.6, marginTop:10 }}>
+        Full weeks only (Monday to Sunday), so a part-week at either end of the data doesn't look like a drop. From Google Search Console.
+      </div>
+    </Card>
+  );
+}
+
+// --- Service pages: where each one ranks over the export's date range ---
+function ServicePagesCard({ S, th, td }) {
+  const P = [...S.servicePages].sort((a, b) => (a.position ?? Infinity) - (b.position ?? Infinity));
+  const per = S.searchConsole && S.searchConsole.period;
+  const periodLabel = per ? `${fmtDate(per.from)} – ${fmtDate(per.to)}` : "the export's date range";
+  const pageNo = (p) => p == null ? null : Math.ceil(p / 10);
+  const onP1 = P.filter(p => p.position != null && p.position <= 10);
+  const ranked = P.filter(p => p.position != null);
+  const best = ranked[0], worst = ranked[ranked.length - 1];
+
+  const bullets = [];
+  if (best) bullets.push(`Closest to page one: ${best.service}, averaging position ${fmtPos(best.position)} (page ${pageNo(best.position)}).`);
+  if (worst && worst !== best) bullets.push(`Furthest back: ${worst.service}, at position ${fmtPos(worst.position)} (page ${pageNo(worst.position)}).`);
+  bullets.push(`Together these pages were shown ${fmtNum(P.reduce((s, p) => s + p.impressions, 0))} times but clicked only ${fmtNum(P.reduce((s, p) => s + p.clicks, 0))} times: people rarely click past page one.`);
+
+  return (
+    <Card id="service-pages" title="Service Pages"
+      subtitle={`Where each service page shows up in Google, on average · ${periodLabel}`}
+      summary={{ headline: onP1.length ? `${onP1.length} of ${P.length} service pages are on page one` : `None of these ${P.length} service pages is on page one of Google yet`, bullets }}>
+      <div style={{ overflowX:"auto" }}>
+        <table style={{ width:"100%", borderCollapse:"collapse", minWidth:560 }}>
+          <thead><tr>
+            <th style={th}>Service</th>
+            <th style={{ ...th, textAlign:"center" }}>Times shown</th>
+            <th style={{ ...th, textAlign:"center" }}>Clicks</th>
+            <th style={{ ...th, textAlign:"center" }}>Avg position</th>
+            <th style={{ ...th, textAlign:"center" }}>Google page</th>
+          </tr></thead>
+          <tbody>
+            {P.map(p => (
+              <tr key={p.path}>
+                <td style={{ ...td, fontWeight:600 }}><a href={`https://www.maximumhealth.ca${p.path}`} target="_blank" rel="noopener" style={{ color:C.text, textDecoration:"none" }}>{p.service}</a></td>
+                <td style={{ ...td, textAlign:"center" }}>{p.impressions ? fmtNum(p.impressions) : "—"}</td>
+                <td style={{ ...td, textAlign:"center" }}>{fmtNum(p.clicks)}</td>
+                <td style={{ ...td, textAlign:"center" }}><PosPill p={p.position} /></td>
+                <td style={{ ...td, textAlign:"center", color:C.muted }}>{p.position == null ? "—" : `Page ${pageNo(p.position)}`}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <div style={{ fontSize:13, color:C.muted, lineHeight:1.6, maxWidth:680, marginTop:14 }}>
+        Average position across every search each page showed up for, from Google Search Console ({periodLabel}).
+        Upgrading these pages (FAQs, prices, "your first visit") is part of the 6-month SEO plan.
+      </div>
+    </Card>
+  );
+}
+
+// --- Phone vs computer ---
+const DEVICE_LABELS = { Mobile: "Phone", Desktop: "Computer", Tablet: "Tablet" };
+
+function DeviceCard({ S }) {
+  const D = [...S.devices].sort((a, b) => b.clicks - a.clicks);
+  const total = D.reduce((s, d) => s + d.clicks, 0) || 1;
+  const get = (k) => D.find(d => d.device === k);
+  const phone = get("Mobile"), comp = get("Desktop");
+  const per = S.searchConsole && S.searchConsole.period;
+  const periodLabel = per ? `${fmtDate(per.from)} – ${fmtDate(per.to)}` : "the export's date range";
+
+  const bullets = [];
+  if (phone && comp) {
+    bullets.push(`${Math.round(phone.clicks / total * 100)}% of clicks come from phones (${fmtNum(phone.clicks)}), ${Math.round(comp.clicks / total * 100)}% from computers (${fmtNum(comp.clicks)}).`);
+    bullets.push(`The website shows up higher on phones: average position ${fmtPos(phone.position)} on a phone vs ${fmtPos(comp.position)} on a computer.`);
+  }
+  return (
+    <Card id="devices" title="Phone vs Computer"
+      subtitle={`Where Google searchers find the website from · ${periodLabel}`}
+      summary={phone && comp ? { headline: phone.clicks >= comp.clicks ? "Most people find the clinic on their phone" : "Most people find the clinic on a computer", bullets } : null}>
+      <div style={{ display:"flex", gap:12, flexWrap:"wrap" }}>
+        {D.map(d => (
+          <SectionKPI key={d.device}
+            label={DEVICE_LABELS[d.device] || d.device}
+            value={`${Math.round(d.clicks / total * 100)}%`}
+            sub={`${fmtNum(d.clicks)} clicks · ${fmtNum(d.impressions)} times shown · avg position ${fmtPos(d.position)}`}
+            color={d === D[0] ? C.greenPale : undefined}
+            accent={d === D[0] ? C.green : C.muted} />
+        ))}
+      </div>
+    </Card>
+  );
+}
+
+function Card({ title, subtitle, children, id, summary }) {
+  return (
+    <div id={id} style={{ background:C.card, borderRadius:14, padding:"24px 22px", boxShadow:"0 2px 12px rgba(0,0,0,0.06)", marginBottom:20, scrollMarginTop:24 }}>
+      <div style={{ marginBottom: summary ? 18 : 16 }}>
+        <div className="chart-title">{title}</div>
+        {subtitle && <div className="chart-subtitle">{subtitle}</div>}
+      </div>
+      {summary && (
+        <div style={{ background:C.greenPale, borderLeft:`3px solid ${C.green}`, borderRadius:8, padding:"14px 18px", marginBottom:20 }}>
+          <div style={{ fontSize:15, fontWeight:700, color:C.green, marginBottom:8 }}>{summary.headline}</div>
+          <ul style={{ margin:0, paddingLeft:18 }}>
+            {summary.bullets.map((b,i) => (
+              <li key={i} style={{ fontSize:13.5, color:C.text, lineHeight:1.6, marginBottom: i===summary.bullets.length-1 ? 0 : 4 }}>{b}</li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {children}
+    </div>
+  );
+}
+
+function LoadingState() {
+  return (
+    <div style={{ background:C.bg, minHeight:"100vh", display:"flex", alignItems:"center", justifyContent:"center" }}>
+      <div style={{ color:C.muted, fontSize:14 }}>Loading…</div>
+    </div>
+  );
+}
+
+function EmptyState({ message }) {
+  return (
+    <div style={{ background:C.bg, minHeight:"100vh", display:"flex", alignItems:"center", justifyContent:"center", padding:"40px 20px" }}>
+      <div style={{ maxWidth:480, textAlign:"center" }}>
+        <div style={{ fontFamily:"'Cormorant Garamond',serif", fontSize:56, color:C.text, marginBottom:12 }}>No data yet</div>
+        <div style={{ fontSize:15, color:C.muted, lineHeight:1.6 }}>{message}</div>
+      </div>
+    </div>
+  );
+}
+
+// --- SEO report shell -------------------------------------------------------------
+// Data: ./data.json, written by scripts/build-search-terms.mjs from the client's search-terms
+// sheet plus (optionally) a Search Console export. See docs/sop-monthly-report-refresh.md.
+function App() {
+  const [S, setS] = useState(null);
+  const [error, setError] = useState(null);
+
+  useEffect(() => {
+    fetch("./data.json", { cache: "no-store" })
+      .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
+      .then(setS)
+      .catch(e => setError(e.message));
+  }, []);
+
+  if (error) return <EmptyState message="The search data for this report hasn't been built yet." />;
+  if (!S) return <LoadingState />;
+
+  const last = S.months[S.months.length - 1];
+  return (
+    <div style={{ background:C.bg, minHeight:"100vh" }}>
+      <nav className="rail">
+        <div className="rail-inner">
+          <a href="../" style={{ display:"inline-flex", alignItems:"center", gap:6, fontSize:11, fontWeight:600, color:"#6B6459", textDecoration:"none", marginBottom:14, letterSpacing:"0.04em", textTransform:"uppercase" }}>← All reports</a>
+          <div className="rail-brand">SEO Report</div>
+          <div className="rail-brand-sub">Maximum Massage</div>
+          <div className="rail-section">
+            <div className="rail-label">Jump to</div>
+            {S.weekly && S.weekly.length > 1 && <a className="rail-btn" href="#weekly-clicks" style={{ textDecoration:"none" }}>Weekly clicks</a>}
+            <a className="rail-btn" href="#search-terms" style={{ textDecoration:"none" }}>Tracked searches</a>
+            {S.servicePages && S.servicePages.length > 0 && <a className="rail-btn" href="#service-pages" style={{ textDecoration:"none" }}>Service pages</a>}
+            {S.practitioners && S.practitioners.length > 0 && <a className="rail-btn" href="#name-searches" style={{ textDecoration:"none" }}>Therapist name searches</a>}
+            {S.devices && S.devices.length > 0 && <a className="rail-btn" href="#devices" style={{ textDecoration:"none" }}>Phone vs computer</a>}
+          </div>
+          <div className="rail-prior">Data through {monthLabel(last)}</div>
+        </div>
+      </nav>
+      <main className="report-content">
+        <div className="report-content-inner">
+          <SearchTab S={S} />
+        </div>
+      </main>
+    </div>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById("root")).render(<App />);
+</script>
+</body>
+</html>

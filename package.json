@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build:monthly": "node scripts/build-monthly-report.mjs"
+    "build:monthly": "node scripts/build-monthly-report.mjs",
+    "build:seo": "node scripts/build-search-terms.mjs"
   },
   "dependencies": {
     "xlsx": "^0.18.5"
