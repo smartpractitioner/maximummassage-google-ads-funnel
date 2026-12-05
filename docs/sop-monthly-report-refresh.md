@@ -224,12 +224,18 @@ also wanted SEO as its own report in the library, not a tab inside the monthly r
    `ehr-revenue/` and `cancellations/` gets summed together, accidentally adding two exports that
    cover the same dates inflates revenue and bookings. Check the date range in the filename
    against what's already there before saving a new one.
-3. **Exported past month-end by mistake?** Revenue and appointment-status files can be trimmed
+3. **Cancellations must be exported for ALL staff — never filtered to a few practitioners.**
+   Revenue is always all-staff, so a filtered cancellations file silently understates every
+   aggregate cancellation rate. The May 2024–Apr 2025 file originally covered only 3 therapists
+   (120 cancellations vs. 1,129 actual), which made cancellations look like they spiked from
+   May 2025; re-pulled all-staff 2026-12-05 and the rate was flat (~20%) throughout. Sanity
+   check: the cancellations file should list the same staff as the revenue file.
+4. **Exported past month-end by mistake?** Revenue and appointment-status files can be trimmed
    back to `<END>` row-by-row (filter on `Purchase Date` / `start_at`). The three Hours Scheduled
    vs. Booked files cannot — they're pre-summed totals for the whole range — so re-pull them.
    Also compare the three hours files before using them: if two are byte-identical, Jane kept
    the previous date range on one of them (happened 2026-11-28).
-4. **A full appointment-status export includes future bookings.** Appointments scheduled for
+5. **A full appointment-status export includes future bookings.** Appointments scheduled for
    days after your export date will be in the cancellations file with a status that isn't
    `cancelled` yet — harmless (the build script only counts rows where `state == "cancelled"`),
    but don't be alarmed seeing dates past "today" in that file.
