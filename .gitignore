@@ -57,3 +57,4 @@ secrets/
 .dev.vars
 *.dev.vars
 /Cloudflare from Custom Web Calendar UI.txt
+a11y-audit.json
